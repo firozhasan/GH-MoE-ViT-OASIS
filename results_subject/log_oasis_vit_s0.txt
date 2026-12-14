@@ -1,0 +1,24 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_vit_s0] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1}  slices train/val/test=4444/900/1144  subjects={'train': 241, 'val': 52, 'test': 53}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_subject.py:184: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[oasis_vit_s0] ep 01/30  loss=1.0804  val_acc=0.4689  val_F1=0.4229  30.2s
+[oasis_vit_s0] ep 02/30  loss=0.6124  val_acc=0.5878  val_F1=0.5892  30.1s
+[oasis_vit_s0] ep 03/30  loss=0.5028  val_acc=0.5167  val_F1=0.4676  30.1s
+[oasis_vit_s0] ep 04/30  loss=0.4551  val_acc=0.5689  val_F1=0.5391  29.9s
+[oasis_vit_s0] ep 05/30  loss=0.4254  val_acc=0.5067  val_F1=0.4421  30.0s
+[oasis_vit_s0] ep 06/30  loss=0.3944  val_acc=0.5122  val_F1=0.4310  29.9s
+[oasis_vit_s0] ep 07/30  loss=0.3860  val_acc=0.5844  val_F1=0.5662  31.8s
+[oasis_vit_s0] ep 08/30  loss=0.3675  val_acc=0.5944  val_F1=0.5906  32.1s
+[oasis_vit_s0] ep 09/30  loss=0.3533  val_acc=0.6133  val_F1=0.5948  32.1s
+[oasis_vit_s0] ep 10/30  loss=0.3403  val_acc=0.5756  val_F1=0.5567  32.0s
+[oasis_vit_s0] ep 11/30  loss=0.3320  val_acc=0.5778  val_F1=0.5680  32.0s
+[oasis_vit_s0] ep 12/30  loss=0.3411  val_acc=0.5389  val_F1=0.5004  32.0s
+[oasis_vit_s0] ep 13/30  loss=0.3330  val_acc=0.5589  val_F1=0.5344  32.0s
+[oasis_vit_s0] ep 14/30  loss=0.3262  val_acc=0.5411  val_F1=0.5091  32.0s
+[oasis_vit_s0] ep 15/30  loss=0.3271  val_acc=0.5367  val_F1=0.5048  32.0s
+[oasis_vit_s0] early stop at ep 15 (best ep 9, val F1 0.5948)
+[oasis_vit_s0] TEST acc=0.4196 F1=0.3065 AUC=0.6778 | subject acc=0.7736 F1=0.3658 | 3-class F1=0.4943
+[oasis_vit_s0] done

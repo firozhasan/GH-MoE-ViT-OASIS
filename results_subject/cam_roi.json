@@ -1,0 +1,221 @@
+{
+  "n_slices": 240,
+  "per_class": 60,
+  "models": {
+    "hybrid": {
+      "energy_frac": {
+        "brain": 0.4218965752448033,
+        "nonbrain": 0.5781034278993805,
+        "vent": 0.03885469152661282
+      },
+      "energy_frac_sd": {
+        "brain": 0.23897678268351766,
+        "nonbrain": 0.23897679292105636,
+        "vent": 0.047736239715292
+      },
+      "enrichment": {
+        "brain": 0.9885555064735168,
+        "nonbrain": 1.0048527471902067,
+        "vent": 1.0794692972447362
+      },
+      "pointing_game_brain": 0.325,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "norm"
+    },
+    "vit": {
+      "energy_frac": {
+        "brain": 0.47949562929570677,
+        "nonbrain": 0.520504372403957,
+        "vent": 0.04217385389805107
+      },
+      "energy_frac_sd": {
+        "brain": 0.2239649997797645,
+        "nonbrain": 0.22396499573043016,
+        "vent": 0.029092004299937812
+      },
+      "enrichment": {
+        "brain": 1.1292022314067753,
+        "nonbrain": 0.9082792037325701,
+        "vent": 1.1561739559561157
+      },
+      "pointing_game_brain": 0.4875,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "blocks.11.norm1"
+    },
+    "swin": {
+      "energy_frac": {
+        "brain": 0.47776989402870335,
+        "nonbrain": 0.5222301019976536,
+        "vent": 0.03883733892968545
+      },
+      "energy_frac_sd": {
+        "brain": 0.0471081951985797,
+        "nonbrain": 0.04710819393191236,
+        "vent": 0.012890493667991014
+      },
+      "enrichment": {
+        "brain": 1.1235886768581733,
+        "nonbrain": 0.9095459512787595,
+        "vent": 1.048282382739478
+      },
+      "pointing_game_brain": 0.375,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "norm"
+    },
+    "maxvit": {
+      "energy_frac": {
+        "brain": 0.5914064367146542,
+        "nonbrain": 0.408593564433977,
+        "vent": 0.04926251828116885
+      },
+      "energy_frac_sd": {
+        "brain": 0.16968188563150013,
+        "nonbrain": 0.16968188311192667,
+        "vent": 0.04978380809917143
+      },
+      "enrichment": {
+        "brain": 1.3919738970531317,
+        "nonbrain": 0.7093872090433746,
+        "vent": 1.2437807388508115
+      },
+      "pointing_game_brain": 0.7041666666666667,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "norm"
+    },
+    "resnet": {
+      "energy_frac": {
+        "brain": 0.592608479068925,
+        "nonbrain": 0.4073915253082911,
+        "vent": 0.06326200052538009
+      },
+      "energy_frac_sd": {
+        "brain": 0.2974266953854166,
+        "nonbrain": 0.29742668683280116,
+        "vent": 0.06090447084757483
+      },
+      "enrichment": {
+        "brain": 1.4024966524286262,
+        "nonbrain": 0.7106817264427134,
+        "vent": 1.838309269108028
+      },
+      "pointing_game_brain": 0.7041666666666667,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "layer4"
+    },
+    "efficientnet": {
+      "energy_frac": {
+        "brain": 0.4877505912600706,
+        "nonbrain": 0.5122494168579579,
+        "vent": 0.05496361966245355
+      },
+      "energy_frac_sd": {
+        "brain": 0.18463289900052976,
+        "nonbrain": 0.18463289683748724,
+        "vent": 0.055570431665806753
+      },
+      "enrichment": {
+        "brain": 1.1463457305466387,
+        "nonbrain": 0.8909388826280519,
+        "vent": 1.4061814123745409
+      },
+      "pointing_game_brain": 0.49583333333333335,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "bn2"
+    },
+    "densenet": {
+      "energy_frac": {
+        "brain": 0.5857950244581124,
+        "nonbrain": 0.41420497860619215,
+        "vent": 0.056234615220584025
+      },
+      "energy_frac_sd": {
+        "brain": 0.2205907622360377,
+        "nonbrain": 0.22059077099122984,
+        "vent": 0.0704225222116361
+      },
+      "enrichment": {
+        "brain": 1.3790266591296378,
+        "nonbrain": 0.7200714554125076,
+        "vent": 1.6055788067431924
+      },
+      "pointing_game_brain": 0.7280334728033473,
+      "n_degenerate": 1,
+      "n_used": 239,
+      "target_layer": "features.norm5"
+    },
+    "simplecnn": {
+      "energy_frac": {
+        "brain": 0.41416323480067757,
+        "nonbrain": 0.5858367625003059,
+        "vent": 0.03562860862231787
+      },
+      "energy_frac_sd": {
+        "brain": 0.21090339949878176,
+        "nonbrain": 0.21090339151705145,
+        "vent": 0.03138875607223612
+      },
+      "enrichment": {
+        "brain": 0.9812994969441213,
+        "nonbrain": 1.0235549268322985,
+        "vent": 1.093192289112936
+      },
+      "pointing_game_brain": 0.5041666666666667,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "features.4"
+    },
+    "ghmoe": {
+      "energy_frac": {
+        "brain": 0.5771361291098098,
+        "nonbrain": 0.4228638723026961,
+        "vent": 0.04370479034841992
+      },
+      "energy_frac_sd": {
+        "brain": 0.2392714801070187,
+        "nonbrain": 0.23927148250277175,
+        "vent": 0.02089987135073578
+      },
+      "enrichment": {
+        "brain": 1.3740573918804988,
+        "nonbrain": 0.7425920357089416,
+        "vent": 1.2698097483572812
+      },
+      "pointing_game_brain": 0.5583333333333333,
+      "n_degenerate": 0,
+      "n_used": 240,
+      "target_layer": "norm"
+    },
+    "ghmoe_conv": {
+      "energy_frac": {
+        "brain": 0.4012013115995639,
+        "nonbrain": 0.5987986928707845,
+        "vent": 0.032409049250551054
+      },
+      "energy_frac_sd": {
+        "brain": 0.1197914959224012,
+        "nonbrain": 0.11979149557575652,
+        "vent": 0.017721043518999037
+      },
+      "enrichment": {
+        "brain": 0.9474873763900096,
+        "nonbrain": 1.0408734277329188,
+        "vent": 0.9333842558431692
+      },
+      "pointing_game_brain": 0.34594594594594597,
+      "n_degenerate": 55,
+      "n_used": 185,
+      "target_layer": "norm"
+    }
+  },
+  "area_frac": {
+    "brain": 0.42591918114902216,
+    "nonbrain": 0.574080818850978,
+    "vent": 0.03748862337903911
+  }
+}

@@ -1,0 +1,25 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/vit_tiny_conv_f2] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/vit_tiny_conv_f2] ep 01/40 loss=1.1252 val_acc=0.4059 val_F1=0.3737 15.9s
+[t88m_age60/vit_tiny_conv_f2] ep 02/40 loss=1.0703 val_acc=0.1667 val_F1=0.0952 15.4s
+[t88m_age60/vit_tiny_conv_f2] ep 03/40 loss=1.0497 val_acc=0.2191 val_F1=0.1839 15.6s
+[t88m_age60/vit_tiny_conv_f2] ep 04/40 loss=1.0542 val_acc=0.2639 val_F1=0.2090 15.4s
+[t88m_age60/vit_tiny_conv_f2] ep 05/40 loss=1.0325 val_acc=0.4414 val_F1=0.4386 15.5s
+[t88m_age60/vit_tiny_conv_f2] ep 06/40 loss=1.0344 val_acc=0.4228 val_F1=0.3447 15.6s
+[t88m_age60/vit_tiny_conv_f2] ep 07/40 loss=1.0290 val_acc=0.2299 val_F1=0.1988 15.6s
+[t88m_age60/vit_tiny_conv_f2] ep 08/40 loss=1.0274 val_acc=0.4321 val_F1=0.4185 15.6s
+[t88m_age60/vit_tiny_conv_f2] ep 09/40 loss=1.0241 val_acc=0.4475 val_F1=0.4198 15.6s
+[t88m_age60/vit_tiny_conv_f2] ep 10/40 loss=1.0252 val_acc=0.4259 val_F1=0.3939 15.4s
+[t88m_age60/vit_tiny_conv_f2] ep 11/40 loss=1.0202 val_acc=0.4583 val_F1=0.4623 15.4s
+[t88m_age60/vit_tiny_conv_f2] ep 12/40 loss=1.0103 val_acc=0.4568 val_F1=0.4176 15.4s
+[t88m_age60/vit_tiny_conv_f2] ep 13/40 loss=1.0050 val_acc=0.3472 val_F1=0.3313 15.5s
+[t88m_age60/vit_tiny_conv_f2] ep 14/40 loss=1.0051 val_acc=0.4552 val_F1=0.4202 15.5s
+[t88m_age60/vit_tiny_conv_f2] ep 15/40 loss=1.0054 val_acc=0.4568 val_F1=0.4214 15.4s
+[t88m_age60/vit_tiny_conv_f2] ep 16/40 loss=0.9967 val_acc=0.4012 val_F1=0.4036 15.4s
+[t88m_age60/vit_tiny_conv_f2] ep 17/40 loss=1.0055 val_acc=0.4537 val_F1=0.3990 15.2s
+[t88m_age60/vit_tiny_conv_f2] ep 18/40 loss=0.9938 val_acc=0.3796 val_F1=0.3735 15.6s
+[t88m_age60/vit_tiny_conv_f2] ep 19/40 loss=0.9956 val_acc=0.3750 val_F1=0.3747 15.5s
+[t88m_age60/vit_tiny_conv_f2] early stop at ep 19 (best ep 11, val F1 0.4623)
+[t88m_age60/vit_tiny_conv_f2] TEST acc=0.4944 F1=0.4620 AUC=0.7045 | subject bal.acc=0.4778 F1=0.4730
+[t88m_age60/vit_tiny_conv_f2] done

@@ -1,0 +1,134 @@
+{
+  "device": "NVIDIA GeForce RTX 3050",
+  "torch": "2.12.0+cu130",
+  "models": {
+    "hybrid": {
+      "params_M": 25.394645,
+      "flops_G": 13.107304704,
+      "flops_top2_G": 11.720038656,
+      "latency_bs1_ms": 10.704100001021288,
+      "latency_bs32_ms": 87.66819999436848,
+      "throughput_img_s": 365.0126271790179
+    },
+    "vit": {
+      "params_M": 21.666819,
+      "flops_G": 8.481671424,
+      "flops_top2_G": 8.481671424,
+      "latency_bs1_ms": 3.302350014564581,
+      "latency_bs32_ms": 31.291999999666587,
+      "throughput_img_s": 1022.6255912163159
+    },
+    "swin": {
+      "params_M": 27.521661,
+      "flops_G": 8.97960192,
+      "flops_top2_G": 8.97960192,
+      "latency_bs1_ms": 7.986950004124083,
+      "latency_bs32_ms": 67.63004999083932,
+      "throughput_img_s": 473.16244782215136
+    },
+    "maxvit": {
+      "params_M": 30.405067,
+      "flops_G": 11.102652384,
+      "flops_top2_G": 11.102652384,
+      "latency_bs1_ms": 18.22025000001304,
+      "latency_bs32_ms": 105.53555001388304,
+      "throughput_img_s": 303.2153619874104
+    },
+    "resnet": {
+      "params_M": 23.514179,
+      "flops_G": 8.1742848,
+      "flops_top2_G": 8.1742848,
+      "latency_bs1_ms": 3.9151499804574996,
+      "latency_bs32_ms": 43.60665001149755,
+      "throughput_img_s": 733.833027567188
+    },
+    "efficientnet": {
+      "params_M": 4.011391,
+      "flops_G": 0.769077184,
+      "flops_top2_G": 0.769077184,
+      "latency_bs1_ms": 5.066500001703389,
+      "latency_bs32_ms": 20.475049983360805,
+      "throughput_img_s": 1562.8777476003736
+    },
+    "densenet": {
+      "params_M": 6.956931,
+      "flops_G": 5.666281472,
+      "flops_top2_G": 5.666281472,
+      "latency_bs1_ms": 10.235499998088926,
+      "latency_bs32_ms": 48.8236999954097,
+      "throughput_img_s": 655.4193967890302
+    },
+    "simplecnn": {
+      "params_M": 0.980739,
+      "flops_G": 1.70518272,
+      "flops_top2_G": 1.70518272,
+      "latency_bs1_ms": 1.151949996710755,
+      "latency_bs32_ms": 13.731800005189143,
+      "throughput_img_s": 2330.357272018777
+    },
+    "ghmoe": {
+      "params_M": 9.833691,
+      "flops_G": 4.361049216,
+      "flops_top2_G": 3.32059968,
+      "latency_bs1_ms": 12.18999999400694,
+      "latency_bs32_ms": 31.117900012759492,
+      "throughput_img_s": 1028.3470281374648
+    },
+    "ghmoe_conv": {
+      "params_M": 9.942195,
+      "flops_G": 4.529038464,
+      "flops_top2_G": 3.488588928,
+      "latency_bs1_ms": 12.120249986764975,
+      "latency_bs32_ms": 32.876700002816506,
+      "throughput_img_s": 973.333698250086
+    },
+    "swin_dense": {
+      "params_M": 25.393765,
+      "flops_G": 13.01916288,
+      "flops_top2_G": 13.01916288,
+      "latency_bs1_ms": 7.346450001932681,
+      "latency_bs32_ms": 81.30280001205392,
+      "throughput_img_s": 393.5903805927433
+    },
+    "hybrid_nogate": {
+      "params_M": 25.098965,
+      "flops_G": 13.10671488,
+      "flops_top2_G": 11.719448832,
+      "latency_bs1_ms": 10.254599998006597,
+      "latency_bs32_ms": 87.6027000049362,
+      "throughput_img_s": 365.28554483134513
+    },
+    "hybrid_dense": {
+      "params_M": 24.203469,
+      "flops_G": 12.64247424,
+      "flops_top2_G": 12.64247424,
+      "latency_bs1_ms": 9.693250016425736,
+      "latency_bs32_ms": 83.15125000081025,
+      "throughput_img_s": 384.8408773131875
+    },
+    "hybrid_nofusion": {
+      "params_M": 24.804053,
+      "flops_G": 12.876093696,
+      "flops_top2_G": 11.488827648,
+      "latency_bs1_ms": 10.332500009099022,
+      "latency_bs32_ms": 86.78650000365451,
+      "throughput_img_s": 368.7209416055781
+    },
+    "hybrid_nomonitor": {
+      "params_M": 23.767253,
+      "flops_G": 12.756642048,
+      "flops_top2_G": 11.369376,
+      "latency_bs1_ms": 9.409850012161769,
+      "latency_bs32_ms": 85.82434999698307,
+      "throughput_img_s": 372.8545570240249
+    },
+    "vit_tiny_conv": {
+      "params_M": 5.633499,
+      "flops_G": 2.317309056,
+      "flops_top2_G": 2.317309056,
+      "latency_bs1_ms": 3.627900005085394,
+      "latency_bs32_ms": 13.793949998216704,
+      "throughput_img_s": 2319.8576190385634
+    }
+  }
+}

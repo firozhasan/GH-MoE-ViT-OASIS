@@ -1,0 +1,20 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/maxvit_f0] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\huggingface_hub\file_download.py:129: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\User\.cache\huggingface\hub\models--timm--maxvit_tiny_tf_224.in1k. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:85: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/maxvit_f0] ep 01/30 loss=1.0936 val_acc=0.5247 val_F1=0.4690 56.8s
+[t88m_age60/maxvit_f0] ep 02/30 loss=0.9773 val_acc=0.5818 val_F1=0.5547 52.9s
+[t88m_age60/maxvit_f0] ep 03/30 loss=0.8429 val_acc=0.5895 val_F1=0.5231 53.1s
+[t88m_age60/maxvit_f0] ep 04/30 loss=0.7394 val_acc=0.5772 val_F1=0.5426 53.1s
+[t88m_age60/maxvit_f0] ep 05/30 loss=0.6462 val_acc=0.5556 val_F1=0.5443 53.1s
+[t88m_age60/maxvit_f0] ep 06/30 loss=0.5651 val_acc=0.5818 val_F1=0.5241 53.2s
+[t88m_age60/maxvit_f0] ep 07/30 loss=0.4771 val_acc=0.5340 val_F1=0.4920 53.2s
+[t88m_age60/maxvit_f0] ep 08/30 loss=0.4185 val_acc=0.5185 val_F1=0.4945 53.5s
+[t88m_age60/maxvit_f0] early stop at ep 8 (best ep 2, val F1 0.5547)
+[t88m_age60/maxvit_f0] TEST acc=0.4361 F1=0.4224 AUC=0.6189 | subject bal.acc=0.4357 F1=0.4078
+[t88m_age60/maxvit_f0] done

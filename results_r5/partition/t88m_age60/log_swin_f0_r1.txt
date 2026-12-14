@@ -1,0 +1,20 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/swin_f0_r1] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[t88m_age60/swin_f0_r1] ep 01/30 loss=1.0878 val_acc=0.5000 val_F1=0.4015 33.1s
+[t88m_age60/swin_f0_r1] ep 02/30 loss=0.9631 val_acc=0.4691 val_F1=0.4444 32.6s
+[t88m_age60/swin_f0_r1] ep 03/30 loss=0.8823 val_acc=0.5247 val_F1=0.4011 32.8s
+[t88m_age60/swin_f0_r1] ep 04/30 loss=0.8007 val_acc=0.5324 val_F1=0.4249 32.6s
+[t88m_age60/swin_f0_r1] ep 05/30 loss=0.7545 val_acc=0.4954 val_F1=0.3810 32.6s
+[t88m_age60/swin_f0_r1] ep 06/30 loss=0.7159 val_acc=0.5509 val_F1=0.4291 32.6s
+[t88m_age60/swin_f0_r1] ep 07/30 loss=0.6738 val_acc=0.5201 val_F1=0.4591 32.7s
+[t88m_age60/swin_f0_r1] ep 08/30 loss=0.5948 val_acc=0.4985 val_F1=0.3614 32.9s
+[t88m_age60/swin_f0_r1] ep 09/30 loss=0.5583 val_acc=0.4769 val_F1=0.3863 32.9s
+[t88m_age60/swin_f0_r1] ep 10/30 loss=0.4967 val_acc=0.4799 val_F1=0.3993 32.7s
+[t88m_age60/swin_f0_r1] ep 11/30 loss=0.4648 val_acc=0.4892 val_F1=0.4159 32.9s
+[t88m_age60/swin_f0_r1] ep 12/30 loss=0.4265 val_acc=0.4877 val_F1=0.3647 32.8s
+[t88m_age60/swin_f0_r1] ep 13/30 loss=0.4150 val_acc=0.4769 val_F1=0.3779 32.6s
+[t88m_age60/swin_f0_r1] early stop at ep 13 (best ep 7, val F1 0.4591)
+[t88m_age60/swin_f0_r1] TEST acc=0.4861 F1=0.4430 AUC=0.6299 | subject bal.acc=0.4825 F1=0.4699
+[t88m_age60/swin_f0_r1] done

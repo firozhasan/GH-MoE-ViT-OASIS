@@ -1,0 +1,114 @@
+{
+ "recipes": {
+  "transformer": {
+   "lr_head": 0.0003,
+   "lr_bb": 3e-05,
+   "wd": 0.05,
+   "max_epochs": 30,
+   "patience": 6,
+   "warmup": 1
+  },
+  "cnn": {
+   "lr_head": 0.001,
+   "lr_bb": 0.0001,
+   "wd": 0.0001,
+   "max_epochs": 30,
+   "patience": 6,
+   "warmup": 1
+  },
+  "scratch": {
+   "lr_head": 0.0005,
+   "lr_bb": 0.0005,
+   "wd": 0.05,
+   "max_epochs": 40,
+   "patience": 8,
+   "warmup": 2
+  }
+ },
+ "family": {
+  "vit": "transformer",
+  "swin": "transformer",
+  "maxvit": "transformer",
+  "hybrid": "transformer",
+  "resnet": "cnn",
+  "efficientnet": "cnn",
+  "densenet": "cnn",
+  "ghmoe": "scratch",
+  "ghmoe_conv": "scratch",
+  "simplecnn": "scratch",
+  "swin_reg": "transformer",
+  "hybrid_reg": "transformer",
+  "swin_dense": "transformer",
+  "hybrid_nogate": "transformer",
+  "hybrid_dense": "transformer",
+  "hybrid_nofusion": "transformer",
+  "hybrid_nomonitor": "transformer",
+  "vit_tiny_conv": "scratch"
+ },
+ "batch": {
+  "vit": 40,
+  "swin": 32,
+  "maxvit": 20,
+  "hybrid": 32,
+  "ghmoe": 64,
+  "ghmoe_conv": 64,
+  "resnet": 32,
+  "efficientnet": 32,
+  "densenet": 32,
+  "simplecnn": 32,
+  "swin_reg": 32,
+  "hybrid_reg": 32,
+  "swin_dense": 32,
+  "hybrid_nogate": 32,
+  "hybrid_dense": 32,
+  "hybrid_nofusion": 32,
+  "hybrid_nomonitor": 32,
+  "vit_tiny_conv": 64
+ },
+ "timm_names": {
+  "vit": "vit_small_patch16_224",
+  "swin": "swin_tiny_patch4_window7_224",
+  "maxvit": "maxvit_tiny_tf_224",
+  "resnet": "resnet50",
+  "efficientnet": "efficientnet_b0",
+  "densenet": "densenet121"
+ },
+ "pretrained_weights": {
+  "vit": "timm/vit_small_patch16_224.augreg_in21k_ft_in1k",
+  "swin": "timm/swin_tiny_patch4_window7_224.ms_in1k",
+  "maxvit": "timm/maxvit_tiny_tf_224.in1k",
+  "resnet": "timm/resnet50.a1_in1k",
+  "efficientnet": "timm/efficientnet_b0.ra_in1k",
+  "densenet": "timm/densenet121.ra_in1k",
+  "hybrid / controls": "timm/swin_tiny_patch4_window7_224.ms_in1k (features_only, out_indices=(2,): stages 1-3)",
+  "vit_tiny_conv": "timm vit_tiny_patch16_224, random init, patch embedding replaced by conv stem",
+  "ghmoe, ghmoe_conv, simplecnn": "random init"
+ },
+ "optimizer": "AdamW, two parameter groups: newly initialised parameters at lr_head, pretrained backbone at lr_bb; for the Hybrid and its controls *all* non-backbone parameters (projection, positional embedding, monitor, GH-MoE / dense blocks, head) use lr_head = 3e-4; linear warm-up then cosine decay per step; gradient clipping at norm 1.0; no gradient accumulation; mixed precision",
+ "regularised_variants": "layer-wise LR decay 0.75 over Swin stages, patch embedding and stage 1 frozen, drop-path 0.2",
+ "loss": "cross-entropy with class weights w_c = n_train / (3 * n_train,c) computed on the training slices of each fold, label smoothing 0.05; MoE models add 0.01 x auxiliary load-balancing loss (token-normalised, mean over blocks)",
+ "early_stopping": "validation slice macro F1 over the classes present in validation; patience 6 (8 for scratch)",
+ "input": {
+  "source": "OASIS-1 PROCESSED/MPRAGE/T88_111/*_t88_masked_gfc.img (skull-stripped) and *_t88_gfc.img (unmasked), FSL_SEG/*_fseg.img; Analyze 7.5, big-endian int16, 176 x 208 x 176, read in Fortran (x-fastest) order",
+  "slices": "axial planes z = 48..100 step 2 of the atlas grid (27 per subject); slice = rot90(volume[:, :, z]) (counter-clockwise, anterior up); no other flips or reorientation",
+  "intensity": "divide by the subject's 99.5th percentile of brain voxels (masked image), clip to [0, 255], 8-bit PNG (208 rows x 176 columns); the same scale is applied to the unmasked image",
+  "network_input": "pad to 208 x 208 (zeros, centred), resize to 224 x 224 (bilinear), grey replicated to 3 channels, normalise (x - 0.5) / 0.5 for every model (not the ImageNet mean / std)",
+  "masks_for_xai": "same padding, nearest-neighbour resize"
+ },
+ "augmentation": "train only: resize to 240 x 240, random 224 x 224 crop, horizontal flip p = 0.5, colour jitter brightness 0.1 and contrast 0.1 (uniform factors in [0.9, 1.1]); evaluation: resize only",
+ "seeds": {
+  "training": "seed = 100 * repeat + fold (+ 1000 * seed_rep for seed repeats); python, numpy, torch",
+  "folds": "StratifiedKFold(5, shuffle=True, random_state=1000 + repeat)",
+  "validation": "random.Random(10 * repeat + fold), 15 % of each class of the outer-training subjects",
+  "nested_inner": "StratifiedKFold(3, shuffle=True, random_state=2000 + 10 * repeat + fold)"
+ },
+ "community_slices_per_subject": 24,
+ "bootstrap": {
+  "replicates": 10000,
+  "resampling": "subjects with replacement within class; all 27 slices of a drawn subject kept; the same replicates for every model (paired)",
+  "interval": "percentile",
+  "p_value": "2 x min((1 + #{d* <= 0}) / (B + 1), (1 + #{d* >= 0}) / (B + 1)), capped at 1",
+  "tost": "max((1 + #{d* <= -m}) / (B + 1), (1 + #{d* >= m}) / (B + 1))",
+  "monte_carlo_check": "bootstrap seeds 0-4"
+ }
+}

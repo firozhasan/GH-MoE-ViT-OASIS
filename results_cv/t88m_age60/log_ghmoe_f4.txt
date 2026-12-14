@@ -1,0 +1,24 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/ghmoe_f4] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/ghmoe_f4] ep 01/40 loss=1.1327 val_acc=0.2948 val_F1=0.2372 21.0s
+[t88m_age60/ghmoe_f4] ep 02/40 loss=1.1281 val_acc=0.2855 val_F1=0.2533 20.7s
+[t88m_age60/ghmoe_f4] ep 03/40 loss=1.1291 val_acc=0.4306 val_F1=0.3336 20.5s
+[t88m_age60/ghmoe_f4] ep 04/40 loss=1.1282 val_acc=0.3056 val_F1=0.2336 20.9s
+[t88m_age60/ghmoe_f4] ep 05/40 loss=1.1273 val_acc=0.3102 val_F1=0.2413 20.7s
+[t88m_age60/ghmoe_f4] ep 06/40 loss=1.1271 val_acc=0.3503 val_F1=0.2861 20.8s
+[t88m_age60/ghmoe_f4] ep 07/40 loss=1.1265 val_acc=0.1698 val_F1=0.0997 20.8s
+[t88m_age60/ghmoe_f4] ep 08/40 loss=1.1271 val_acc=0.3457 val_F1=0.3451 20.6s
+[t88m_age60/ghmoe_f4] ep 09/40 loss=1.1156 val_acc=0.3920 val_F1=0.3108 20.6s
+[t88m_age60/ghmoe_f4] ep 10/40 loss=1.1223 val_acc=0.3843 val_F1=0.3814 20.6s
+[t88m_age60/ghmoe_f4] ep 11/40 loss=1.1135 val_acc=0.4136 val_F1=0.3259 20.8s
+[t88m_age60/ghmoe_f4] ep 12/40 loss=1.0892 val_acc=0.3441 val_F1=0.3347 20.7s
+[t88m_age60/ghmoe_f4] ep 13/40 loss=1.0835 val_acc=0.2840 val_F1=0.2458 20.6s
+[t88m_age60/ghmoe_f4] ep 14/40 loss=1.0786 val_acc=0.3302 val_F1=0.3143 20.8s
+[t88m_age60/ghmoe_f4] ep 15/40 loss=1.0862 val_acc=0.4861 val_F1=0.3611 20.7s
+[t88m_age60/ghmoe_f4] ep 16/40 loss=1.2304 val_acc=0.3210 val_F1=0.2573 20.8s
+[t88m_age60/ghmoe_f4] ep 17/40 loss=1.1006 val_acc=0.2608 val_F1=0.2123 20.8s
+[t88m_age60/ghmoe_f4] ep 18/40 loss=1.1196 val_acc=0.4799 val_F1=0.3188 20.4s
+[t88m_age60/ghmoe_f4] early stop at ep 18 (best ep 10, val F1 0.3814)
+[t88m_age60/ghmoe_f4] TEST acc=0.2745 F1=0.2670 AUC=0.5789 | subject bal.acc=0.3922 F1=0.2049
+[t88m_age60/ghmoe_f4] done

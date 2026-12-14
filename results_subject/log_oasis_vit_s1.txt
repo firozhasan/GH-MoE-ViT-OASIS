@@ -1,0 +1,16 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_vit_s1] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1}  slices train/val/test=4444/900/1144  subjects={'train': 241, 'val': 52, 'test': 53}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_subject.py:184: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[oasis_vit_s1] ep 01/30  loss=1.2085  val_acc=0.6089  val_F1=0.5806  32.4s
+[oasis_vit_s1] ep 02/30  loss=0.6902  val_acc=0.5144  val_F1=0.4320  32.0s
+[oasis_vit_s1] ep 03/30  loss=0.5673  val_acc=0.5433  val_F1=0.5110  32.0s
+[oasis_vit_s1] ep 04/30  loss=0.4768  val_acc=0.4789  val_F1=0.4132  32.0s
+[oasis_vit_s1] ep 05/30  loss=0.4388  val_acc=0.5156  val_F1=0.4622  32.0s
+[oasis_vit_s1] ep 06/30  loss=0.4080  val_acc=0.5067  val_F1=0.4766  31.9s
+[oasis_vit_s1] ep 07/30  loss=0.3855  val_acc=0.4933  val_F1=0.4568  31.9s
+[oasis_vit_s1] early stop at ep 7 (best ep 1, val F1 0.5806)
+[oasis_vit_s1] TEST acc=0.4694 F1=0.3808 AUC=0.6841 | subject acc=0.6792 F1=0.3380 | 3-class F1=0.5662
+[oasis_vit_s1] done

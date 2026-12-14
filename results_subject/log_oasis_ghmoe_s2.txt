@@ -1,0 +1,45 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_ghmoe_s2] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2}  slices train/val/test=4444/900/1144  subjects={'train': 242, 'val': 52, 'test': 53}
+[oasis_ghmoe_s2] ep 01/40  loss=1.4600  val_acc=0.0000  val_F1=0.0000  25.7s
+[oasis_ghmoe_s2] ep 02/40  loss=1.3876  val_acc=0.2678  val_F1=0.1676  25.8s
+[oasis_ghmoe_s2] ep 03/40  loss=1.3790  val_acc=0.2389  val_F1=0.2368  25.5s
+[oasis_ghmoe_s2] ep 04/40  loss=1.3469  val_acc=0.2811  val_F1=0.2814  25.5s
+[oasis_ghmoe_s2] ep 05/40  loss=1.3487  val_acc=0.2611  val_F1=0.1696  25.4s
+[oasis_ghmoe_s2] ep 06/40  loss=1.3415  val_acc=0.3089  val_F1=0.2859  25.6s
+[oasis_ghmoe_s2] ep 07/40  loss=1.3353  val_acc=0.2411  val_F1=0.2168  25.6s
+[oasis_ghmoe_s2] ep 08/40  loss=1.3358  val_acc=0.2222  val_F1=0.2005  25.7s
+[oasis_ghmoe_s2] ep 09/40  loss=1.3309  val_acc=0.2744  val_F1=0.2600  25.4s
+[oasis_ghmoe_s2] ep 10/40  loss=1.3324  val_acc=0.2633  val_F1=0.2118  25.3s
+[oasis_ghmoe_s2] ep 11/40  loss=1.3272  val_acc=0.2756  val_F1=0.2502  25.7s
+[oasis_ghmoe_s2] ep 12/40  loss=1.3175  val_acc=0.2322  val_F1=0.2097  25.8s
+[oasis_ghmoe_s2] ep 13/40  loss=1.3083  val_acc=0.2644  val_F1=0.2713  26.1s
+[oasis_ghmoe_s2] ep 14/40  loss=1.3123  val_acc=0.3822  val_F1=0.3524  25.7s
+[oasis_ghmoe_s2] ep 15/40  loss=1.2909  val_acc=0.2722  val_F1=0.2800  25.3s
+[oasis_ghmoe_s2] ep 16/40  loss=1.2771  val_acc=0.2600  val_F1=0.2613  25.9s
+[oasis_ghmoe_s2] ep 17/40  loss=1.2654  val_acc=0.2967  val_F1=0.3037  25.1s
+[oasis_ghmoe_s2] ep 18/40  loss=1.2724  val_acc=0.2478  val_F1=0.2414  25.7s
+[oasis_ghmoe_s2] ep 19/40  loss=1.2632  val_acc=0.3133  val_F1=0.2830  25.5s
+[oasis_ghmoe_s2] ep 20/40  loss=1.2522  val_acc=0.2944  val_F1=0.3238  25.4s
+[oasis_ghmoe_s2] ep 21/40  loss=1.2438  val_acc=0.3344  val_F1=0.3533  25.6s
+[oasis_ghmoe_s2] ep 22/40  loss=1.2215  val_acc=0.3678  val_F1=0.3344  25.6s
+[oasis_ghmoe_s2] ep 23/40  loss=1.2296  val_acc=0.2944  val_F1=0.3046  25.6s
+[oasis_ghmoe_s2] ep 24/40  loss=1.1989  val_acc=0.3011  val_F1=0.3180  25.5s
+[oasis_ghmoe_s2] ep 25/40  loss=1.2059  val_acc=0.3322  val_F1=0.3155  25.7s
+[oasis_ghmoe_s2] ep 26/40  loss=1.1994  val_acc=0.3633  val_F1=0.3860  25.4s
+[oasis_ghmoe_s2] ep 27/40  loss=1.1921  val_acc=0.3700  val_F1=0.3940  25.7s
+[oasis_ghmoe_s2] ep 28/40  loss=1.1809  val_acc=0.3344  val_F1=0.3535  25.8s
+[oasis_ghmoe_s2] ep 29/40  loss=1.1703  val_acc=0.3422  val_F1=0.3649  25.5s
+[oasis_ghmoe_s2] ep 30/40  loss=1.1631  val_acc=0.3456  val_F1=0.3526  25.4s
+[oasis_ghmoe_s2] ep 31/40  loss=1.1726  val_acc=0.3800  val_F1=0.3827  25.7s
+[oasis_ghmoe_s2] ep 32/40  loss=1.1455  val_acc=0.3856  val_F1=0.3766  25.9s
+[oasis_ghmoe_s2] ep 33/40  loss=1.1384  val_acc=0.3811  val_F1=0.3917  25.4s
+[oasis_ghmoe_s2] ep 34/40  loss=1.1332  val_acc=0.4011  val_F1=0.4000  25.5s
+[oasis_ghmoe_s2] ep 35/40  loss=1.1190  val_acc=0.3967  val_F1=0.4122  25.7s
+[oasis_ghmoe_s2] ep 36/40  loss=1.1140  val_acc=0.3922  val_F1=0.4031  25.5s
+[oasis_ghmoe_s2] ep 37/40  loss=1.1197  val_acc=0.4033  val_F1=0.4088  26.1s
+[oasis_ghmoe_s2] ep 38/40  loss=1.1050  val_acc=0.3956  val_F1=0.4080  26.1s
+[oasis_ghmoe_s2] ep 39/40  loss=1.1124  val_acc=0.4011  val_F1=0.4121  25.3s
+[oasis_ghmoe_s2] ep 40/40  loss=1.1039  val_acc=0.4011  val_F1=0.4117  25.8s
+[oasis_ghmoe_s2] TEST acc=0.3287 F1=0.2995 AUC=0.6239 | subject acc=0.5094 F1=0.2473 | 3-class F1=0.4890
+[oasis_ghmoe_s2] done

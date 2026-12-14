@@ -1,0 +1,15 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_all/swin_f3] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=5664/1008/1656 subjects={'train': {'CDR0': 181, 'CDR0.5': 39, 'CDR1+': 16}, 'val': {'CDR0': 32, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 53, 'CDR0.5': 12, 'CDR1+': 4}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[kag_all/swin_f3] ep 01/30 loss=1.0751 val_acc=0.6121 val_F1=0.4416 50.6s
+[kag_all/swin_f3] ep 02/30 loss=0.8812 val_acc=0.6786 val_F1=0.5103 50.3s
+[kag_all/swin_f3] ep 03/30 loss=0.7704 val_acc=0.7312 val_F1=0.4758 50.3s
+[kag_all/swin_f3] ep 04/30 loss=0.6836 val_acc=0.6944 val_F1=0.4722 50.4s
+[kag_all/swin_f3] ep 05/30 loss=0.6061 val_acc=0.7480 val_F1=0.4889 50.2s
+[kag_all/swin_f3] ep 06/30 loss=0.5553 val_acc=0.7341 val_F1=0.4944 50.3s
+[kag_all/swin_f3] ep 07/30 loss=0.5184 val_acc=0.7262 val_F1=0.4958 50.6s
+[kag_all/swin_f3] ep 08/30 loss=0.4861 val_acc=0.7212 val_F1=0.4494 50.5s
+[kag_all/swin_f3] early stop at ep 8 (best ep 2, val F1 0.5103)
+[kag_all/swin_f3] TEST acc=0.6830 F1=0.5277 AUC=0.8075 | subject bal.acc=0.5294 F1=0.4727
+[kag_all/swin_f3] done

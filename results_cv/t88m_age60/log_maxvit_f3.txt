@@ -1,0 +1,19 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/maxvit_f3] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:85: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/maxvit_f3] ep 01/30 loss=1.0936 val_acc=0.2670 val_F1=0.2149 56.3s
+[t88m_age60/maxvit_f3] ep 02/30 loss=0.9679 val_acc=0.5247 val_F1=0.4375 53.9s
+[t88m_age60/maxvit_f3] ep 03/30 loss=0.8603 val_acc=0.4630 val_F1=0.4284 53.6s
+[t88m_age60/maxvit_f3] ep 04/30 loss=0.7368 val_acc=0.5077 val_F1=0.4456 53.4s
+[t88m_age60/maxvit_f3] ep 05/30 loss=0.6050 val_acc=0.4799 val_F1=0.3951 53.4s
+[t88m_age60/maxvit_f3] ep 06/30 loss=0.5373 val_acc=0.5231 val_F1=0.4093 53.3s
+[t88m_age60/maxvit_f3] ep 07/30 loss=0.4429 val_acc=0.4306 val_F1=0.3821 53.3s
+[t88m_age60/maxvit_f3] ep 08/30 loss=0.3778 val_acc=0.4691 val_F1=0.4085 53.0s
+[t88m_age60/maxvit_f3] ep 09/30 loss=0.3377 val_acc=0.4969 val_F1=0.4013 53.1s
+[t88m_age60/maxvit_f3] ep 10/30 loss=0.3051 val_acc=0.4846 val_F1=0.3931 53.3s
+[t88m_age60/maxvit_f3] early stop at ep 10 (best ep 4, val F1 0.4456)
+[t88m_age60/maxvit_f3] TEST acc=0.5109 F1=0.4682 AUC=0.6830 | subject bal.acc=0.5568 F1=0.5274
+[t88m_age60/maxvit_f3] done

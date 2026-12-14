@@ -1,0 +1,19 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/resnet_f4_i1] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=2430/432/1431 subjects={'train': {'CDR0': 45, 'CDR0.5': 31, 'CDR1+': 14}, 'val': {'CDR0': 8, 'CDR0.5': 6, 'CDR1+': 2}, 'test': {'CDR0': 26, 'CDR0.5': 19, 'CDR1+': 8}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:98: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/resnet_f4_i1] ep 01/30 loss=1.1031 val_acc=0.5093 val_F1=0.2478 18.6s
+[t88m_age60/resnet_f4_i1] ep 02/30 loss=1.0385 val_acc=0.4583 val_F1=0.3830 18.1s
+[t88m_age60/resnet_f4_i1] ep 03/30 loss=0.9779 val_acc=0.4144 val_F1=0.4038 18.0s
+[t88m_age60/resnet_f4_i1] ep 04/30 loss=0.9219 val_acc=0.5069 val_F1=0.4686 18.1s
+[t88m_age60/resnet_f4_i1] ep 05/30 loss=0.8615 val_acc=0.4676 val_F1=0.4299 18.2s
+[t88m_age60/resnet_f4_i1] ep 06/30 loss=0.8132 val_acc=0.4676 val_F1=0.3882 18.0s
+[t88m_age60/resnet_f4_i1] ep 07/30 loss=0.7811 val_acc=0.4468 val_F1=0.3901 17.9s
+[t88m_age60/resnet_f4_i1] ep 08/30 loss=0.7351 val_acc=0.4907 val_F1=0.4101 17.8s
+[t88m_age60/resnet_f4_i1] ep 09/30 loss=0.6967 val_acc=0.4907 val_F1=0.4196 17.8s
+[t88m_age60/resnet_f4_i1] ep 10/30 loss=0.6516 val_acc=0.4630 val_F1=0.4118 17.9s
+[t88m_age60/resnet_f4_i1] early stop at ep 10 (best ep 4, val F1 0.4686)
+[t88m_age60/resnet_f4_i1] TEST acc=0.5262 F1=0.5141 AUC=0.7142 | subject bal.acc=0.5391 F1=0.5627
+[t88m_age60/resnet_f4_i1] done

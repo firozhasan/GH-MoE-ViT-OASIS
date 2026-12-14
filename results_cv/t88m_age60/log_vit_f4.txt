@@ -1,0 +1,18 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/vit_f4] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:85: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/vit_f4] ep 01/30 loss=1.1158 val_acc=0.4167 val_F1=0.4180 23.7s
+[t88m_age60/vit_f4] ep 02/30 loss=0.9616 val_acc=0.4182 val_F1=0.4015 23.5s
+[t88m_age60/vit_f4] ep 03/30 loss=0.8654 val_acc=0.4907 val_F1=0.4336 23.6s
+[t88m_age60/vit_f4] ep 04/30 loss=0.7644 val_acc=0.4506 val_F1=0.4164 23.6s
+[t88m_age60/vit_f4] ep 05/30 loss=0.7100 val_acc=0.4738 val_F1=0.3965 23.4s
+[t88m_age60/vit_f4] ep 06/30 loss=0.6344 val_acc=0.4182 val_F1=0.3904 23.8s
+[t88m_age60/vit_f4] ep 07/30 loss=0.5671 val_acc=0.4830 val_F1=0.3823 23.4s
+[t88m_age60/vit_f4] ep 08/30 loss=0.5112 val_acc=0.5154 val_F1=0.4305 23.6s
+[t88m_age60/vit_f4] ep 09/30 loss=0.4488 val_acc=0.4738 val_F1=0.4140 23.6s
+[t88m_age60/vit_f4] early stop at ep 9 (best ep 3, val F1 0.4336)
+[t88m_age60/vit_f4] TEST acc=0.4777 F1=0.4094 AUC=0.6352 | subject bal.acc=0.5472 F1=0.4273
+[t88m_age60/vit_f4] done

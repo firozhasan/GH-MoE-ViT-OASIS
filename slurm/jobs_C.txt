@@ -1,0 +1,18 @@
+$PY -u src/train_vol3d.py --fold 0
+$PY -u src/train_vol3d.py --fold 1
+$PY -u src/train_vol3d.py --fold 2
+$PY -u src/train_vol3d.py --fold 3
+$PY -u src/train_vol3d.py --fold 4
+$PY -u src/train_vol3d.py --fold 0 --seed_rep 1
+$PY -u src/train_vol3d.py --fold 1 --seed_rep 1
+$PY -u src/train_vol3d.py --fold 2 --seed_rep 1
+$PY -u src/train_vol3d.py --fold 3 --seed_rep 1
+$PY -u src/train_vol3d.py --fold 4 --seed_rep 1
+$PY -u src/train_vol3d.py --fold 0 --seed_rep 2
+$PY -u src/train_vol3d.py --fold 1 --seed_rep 2
+$PY -u src/train_vol3d.py --fold 2 --seed_rep 2
+$PY -u src/train_vol3d.py --fold 3 --seed_rep 2
+$PY -u src/train_vol3d.py --fold 4 --seed_rep 2
+$PY -u src/train_vol3d.py --split full --seed_rep 0
+$PY -u src/train_vol3d.py --split full --seed_rep 1
+$PY -u src/train_vol3d.py --split full --seed_rep 2

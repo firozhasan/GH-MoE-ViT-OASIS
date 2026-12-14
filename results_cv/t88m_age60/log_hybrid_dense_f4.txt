@@ -1,0 +1,14 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/hybrid_dense_f4] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[t88m_age60/hybrid_dense_f4] ep 01/30 loss=1.1007 val_acc=0.5216 val_F1=0.5061 39.2s
+[t88m_age60/hybrid_dense_f4] ep 02/30 loss=0.9847 val_acc=0.5201 val_F1=0.3804 38.9s
+[t88m_age60/hybrid_dense_f4] ep 03/30 loss=0.8861 val_acc=0.4707 val_F1=0.4534 38.9s
+[t88m_age60/hybrid_dense_f4] ep 04/30 loss=0.7854 val_acc=0.5015 val_F1=0.4644 38.8s
+[t88m_age60/hybrid_dense_f4] ep 05/30 loss=0.7286 val_acc=0.4846 val_F1=0.4817 38.9s
+[t88m_age60/hybrid_dense_f4] ep 06/30 loss=0.6977 val_acc=0.5062 val_F1=0.4708 38.8s
+[t88m_age60/hybrid_dense_f4] ep 07/30 loss=0.6119 val_acc=0.5093 val_F1=0.4336 38.9s
+[t88m_age60/hybrid_dense_f4] early stop at ep 7 (best ep 1, val F1 0.5061)
+[t88m_age60/hybrid_dense_f4] TEST acc=0.4482 F1=0.4146 AUC=0.6169 | subject bal.acc=0.4804 F1=0.4158
+[t88m_age60/hybrid_dense_f4] done

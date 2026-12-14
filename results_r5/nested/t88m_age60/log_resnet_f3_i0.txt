@@ -1,0 +1,32 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/resnet_f3_i0] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=2430/432/1431 subjects={'train': {'CDR0': 44, 'CDR0.5': 32, 'CDR1+': 14}, 'val': {'CDR0': 8, 'CDR0.5': 6, 'CDR1+': 2}, 'test': {'CDR0': 27, 'CDR0.5': 18, 'CDR1+': 8}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:98: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/resnet_f3_i0] ep 01/30 loss=1.1004 val_acc=0.4583 val_F1=0.3191 18.7s
+[t88m_age60/resnet_f3_i0] ep 02/30 loss=1.0188 val_acc=0.3889 val_F1=0.3351 18.6s
+[t88m_age60/resnet_f3_i0] ep 03/30 loss=0.9593 val_acc=0.4352 val_F1=0.4024 18.6s
+[t88m_age60/resnet_f3_i0] ep 04/30 loss=0.9125 val_acc=0.3866 val_F1=0.3639 18.4s
+[t88m_age60/resnet_f3_i0] ep 05/30 loss=0.8777 val_acc=0.4444 val_F1=0.3768 18.6s
+[t88m_age60/resnet_f3_i0] ep 06/30 loss=0.8352 val_acc=0.4398 val_F1=0.4075 18.6s
+[t88m_age60/resnet_f3_i0] ep 07/30 loss=0.7925 val_acc=0.4537 val_F1=0.3826 18.6s
+[t88m_age60/resnet_f3_i0] ep 08/30 loss=0.7508 val_acc=0.4537 val_F1=0.4249 18.9s
+[t88m_age60/resnet_f3_i0] ep 09/30 loss=0.7314 val_acc=0.4259 val_F1=0.4097 18.8s
+[t88m_age60/resnet_f3_i0] ep 10/30 loss=0.6826 val_acc=0.4491 val_F1=0.4105 18.4s
+[t88m_age60/resnet_f3_i0] ep 11/30 loss=0.6386 val_acc=0.4537 val_F1=0.4442 18.8s
+[t88m_age60/resnet_f3_i0] ep 12/30 loss=0.6118 val_acc=0.4583 val_F1=0.4456 18.7s
+[t88m_age60/resnet_f3_i0] ep 13/30 loss=0.5629 val_acc=0.4583 val_F1=0.4274 18.7s
+[t88m_age60/resnet_f3_i0] ep 14/30 loss=0.5333 val_acc=0.4630 val_F1=0.4402 18.6s
+[t88m_age60/resnet_f3_i0] ep 15/30 loss=0.5278 val_acc=0.4514 val_F1=0.4191 18.6s
+[t88m_age60/resnet_f3_i0] ep 16/30 loss=0.5164 val_acc=0.4583 val_F1=0.4483 18.7s
+[t88m_age60/resnet_f3_i0] ep 17/30 loss=0.4946 val_acc=0.4769 val_F1=0.4640 18.9s
+[t88m_age60/resnet_f3_i0] ep 18/30 loss=0.4645 val_acc=0.4583 val_F1=0.4370 18.7s
+[t88m_age60/resnet_f3_i0] ep 19/30 loss=0.4720 val_acc=0.4722 val_F1=0.4462 18.9s
+[t88m_age60/resnet_f3_i0] ep 20/30 loss=0.4475 val_acc=0.4907 val_F1=0.4541 18.9s
+[t88m_age60/resnet_f3_i0] ep 21/30 loss=0.4389 val_acc=0.4583 val_F1=0.4432 18.9s
+[t88m_age60/resnet_f3_i0] ep 22/30 loss=0.4394 val_acc=0.4769 val_F1=0.4627 18.8s
+[t88m_age60/resnet_f3_i0] ep 23/30 loss=0.4181 val_acc=0.4699 val_F1=0.4372 18.9s
+[t88m_age60/resnet_f3_i0] early stop at ep 23 (best ep 17, val F1 0.4640)
+[t88m_age60/resnet_f3_i0] TEST acc=0.5017 F1=0.4386 AUC=0.6124 | subject bal.acc=0.5108 F1=0.4972
+[t88m_age60/resnet_f3_i0] done

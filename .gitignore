@@ -1,0 +1,7 @@
+data/
+checkpoints/
+*.pt
+__pycache__/
+*.png
+*.docx
+*.pdf

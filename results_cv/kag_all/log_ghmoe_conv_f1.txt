@@ -1,0 +1,29 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_all/ghmoe_conv_f1] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=5640/1008/1680 subjects={'train': {'CDR0': 181, 'CDR0.5': 39, 'CDR1+': 15}, 'val': {'CDR0': 32, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 53, 'CDR0.5': 12, 'CDR1+': 5}}
+[kag_all/ghmoe_conv_f1] ep 01/40 loss=1.1633 val_acc=0.7679 val_F1=0.3522 33.5s
+[kag_all/ghmoe_conv_f1] ep 02/40 loss=1.0968 val_acc=0.6577 val_F1=0.4025 32.8s
+[kag_all/ghmoe_conv_f1] ep 03/40 loss=1.0882 val_acc=0.6270 val_F1=0.3908 33.1s
+[kag_all/ghmoe_conv_f1] ep 04/40 loss=1.0655 val_acc=0.6071 val_F1=0.3603 32.9s
+[kag_all/ghmoe_conv_f1] ep 05/40 loss=1.0821 val_acc=0.5496 val_F1=0.3366 32.7s
+[kag_all/ghmoe_conv_f1] ep 06/40 loss=1.1511 val_acc=0.4454 val_F1=0.2871 32.8s
+[kag_all/ghmoe_conv_f1] ep 07/40 loss=1.1031 val_acc=0.4137 val_F1=0.3982 32.8s
+[kag_all/ghmoe_conv_f1] ep 08/40 loss=1.0780 val_acc=0.5228 val_F1=0.3246 32.7s
+[kag_all/ghmoe_conv_f1] ep 09/40 loss=1.0876 val_acc=0.5238 val_F1=0.4181 33.0s
+[kag_all/ghmoe_conv_f1] ep 10/40 loss=1.0639 val_acc=0.6409 val_F1=0.4964 32.9s
+[kag_all/ghmoe_conv_f1] ep 11/40 loss=1.0366 val_acc=0.7063 val_F1=0.4850 33.3s
+[kag_all/ghmoe_conv_f1] ep 12/40 loss=1.0505 val_acc=0.4444 val_F1=0.3451 33.3s
+[kag_all/ghmoe_conv_f1] ep 13/40 loss=1.0426 val_acc=0.6280 val_F1=0.4774 32.9s
+[kag_all/ghmoe_conv_f1] ep 14/40 loss=1.0193 val_acc=0.6905 val_F1=0.5233 33.6s
+[kag_all/ghmoe_conv_f1] ep 15/40 loss=1.0150 val_acc=0.7073 val_F1=0.5389 33.0s
+[kag_all/ghmoe_conv_f1] ep 16/40 loss=1.0111 val_acc=0.4970 val_F1=0.4116 32.9s
+[kag_all/ghmoe_conv_f1] ep 17/40 loss=1.0091 val_acc=0.5268 val_F1=0.4447 33.3s
+[kag_all/ghmoe_conv_f1] ep 18/40 loss=1.0069 val_acc=0.5694 val_F1=0.4450 32.9s
+[kag_all/ghmoe_conv_f1] ep 19/40 loss=0.9997 val_acc=0.7173 val_F1=0.5197 32.9s
+[kag_all/ghmoe_conv_f1] ep 20/40 loss=0.9790 val_acc=0.7540 val_F1=0.5251 32.9s
+[kag_all/ghmoe_conv_f1] ep 21/40 loss=0.9740 val_acc=0.6964 val_F1=0.5248 33.2s
+[kag_all/ghmoe_conv_f1] ep 22/40 loss=0.9784 val_acc=0.2540 val_F1=0.2218 33.2s
+[kag_all/ghmoe_conv_f1] ep 23/40 loss=0.9536 val_acc=0.6865 val_F1=0.4231 33.0s
+[kag_all/ghmoe_conv_f1] early stop at ep 23 (best ep 15, val F1 0.5389)
+[kag_all/ghmoe_conv_f1] TEST acc=0.6673 F1=0.5076 AUC=0.8041 | subject bal.acc=0.5960 F1=0.5628
+[kag_all/ghmoe_conv_f1] done

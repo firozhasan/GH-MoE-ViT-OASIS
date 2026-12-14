@@ -1,0 +1,573 @@
+{
+ "device": "NVIDIA GeForce RTX 3050",
+ "torch": "2.12.0+cu130",
+ "timm": "1.0.27",
+ "cuda": "13.0",
+ "cudnn": 92000,
+ "python": "3.10.11",
+ "precision": "fp16 autocast",
+ "timing": "20 warm-up, 5 x 50 synchronised passes",
+ "models": {
+  "hybrid": {
+   "params_M": 25.394645,
+   "flops_G": 13.107304704,
+   "flops_top2_hypothetical_G": 11.720038656,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution",
+    "aten.mm"
+   ],
+   "latency_bs1": {
+    "median_ms": 12.040500005241483,
+    "repeat_range_ms": [
+     10.871900012716651,
+     14.688649971503764
+    ]
+   },
+   "peak_mem_bs1_MB": 169.779296875,
+   "latency_bs32": {
+    "median_ms": 87.45380002073944,
+    "repeat_range_ms": [
+     87.44039997691289,
+     87.54735003458336
+    ]
+   },
+   "peak_mem_bs32_MB": 566.08447265625,
+   "latency_subject27": {
+    "median_ms": 74.31429997086525,
+    "repeat_range_ms": [
+     74.30560002103448,
+     74.31820000056177
+    ]
+   },
+   "peak_mem_subject27_MB": 499.56591796875,
+   "throughput_img_s": 365.90748477952116
+  },
+  "vit": {
+   "params_M": 21.666819,
+   "flops_G": 8.481671424,
+   "flops_top2_hypothetical_G": 8.481671424,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 4.908100003376603,
+    "repeat_range_ms": [
+     4.657600016798824,
+     6.121450045611709
+    ]
+   },
+   "peak_mem_bs1_MB": 137.75634765625,
+   "latency_bs32": {
+    "median_ms": 31.25429997453466,
+    "repeat_range_ms": [
+     31.246700033079833,
+     31.264849996659905
+    ]
+   },
+   "peak_mem_bs32_MB": 228.36962890625,
+   "latency_subject27": {
+    "median_ms": 26.306600077077746,
+    "repeat_range_ms": [
+     26.299500023014843,
+     26.318749936763197
+    ]
+   },
+   "peak_mem_subject27_MB": 211.83056640625,
+   "throughput_img_s": 1023.8591178197214
+  },
+  "swin": {
+   "params_M": 27.521661,
+   "flops_G": 8.97960192,
+   "flops_top2_hypothetical_G": 8.97960192,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution",
+    "aten.mm"
+   ],
+   "latency_bs1": {
+    "median_ms": 7.599450007546693,
+    "repeat_range_ms": [
+     7.436349987983704,
+     7.802649983204901
+    ]
+   },
+   "peak_mem_bs1_MB": 184.7197265625,
+   "latency_bs32": {
+    "median_ms": 67.57795001612976,
+    "repeat_range_ms": [
+     67.5753999967128,
+     67.59575003525242
+    ]
+   },
+   "peak_mem_bs32_MB": 571.15185546875,
+   "latency_subject27": {
+    "median_ms": 57.51464999048039,
+    "repeat_range_ms": [
+     57.50080000143498,
+     57.51850001979619
+    ]
+   },
+   "peak_mem_subject27_MB": 507.31591796875,
+   "throughput_img_s": 473.52723769161565
+  },
+  "maxvit": {
+   "params_M": 30.405067,
+   "flops_G": 11.102652384,
+   "flops_top2_hypothetical_G": 11.102652384,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 19.88889998756349,
+    "repeat_range_ms": [
+     18.198749981820583,
+     22.080649971030653
+    ]
+   },
+   "peak_mem_bs1_MB": 206.81298828125,
+   "latency_bs32": {
+    "median_ms": 105.6101499707438,
+    "repeat_range_ms": [
+     105.57899996638298,
+     105.61239998787642
+    ]
+   },
+   "peak_mem_bs32_MB": 855.66064453125,
+   "latency_subject27": {
+    "median_ms": 89.45844991831109,
+    "repeat_range_ms": [
+     89.43915000418201,
+     89.5188000285998
+    ]
+   },
+   "peak_mem_subject27_MB": 749.58154296875,
+   "throughput_img_s": 303.0011794213403
+  },
+  "resnet": {
+   "params_M": 23.514179,
+   "flops_G": 8.1742848,
+   "flops_top2_hypothetical_G": 8.1742848,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 3.7488500238396227,
+    "repeat_range_ms": [
+     3.7357500405050814,
+     3.801999962888658
+    ]
+   },
+   "peak_mem_bs1_MB": 151.77880859375,
+   "latency_bs32": {
+    "median_ms": 43.56125002959743,
+    "repeat_range_ms": [
+     43.557650002185255,
+     43.56510000070557
+    ]
+   },
+   "peak_mem_bs32_MB": 340.0634765625,
+   "latency_subject27": {
+    "median_ms": 37.41225000703707,
+    "repeat_range_ms": [
+     37.404650065582246,
+     37.41850005462766
+    ]
+   },
+   "peak_mem_subject27_MB": 308.91162109375,
+   "throughput_img_s": 734.597835880692
+  },
+  "efficientnet": {
+   "params_M": 4.011391,
+   "flops_G": 0.769077184,
+   "flops_top2_hypothetical_G": 0.769077184,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 5.128299992065877,
+    "repeat_range_ms": [
+     5.077800014987588,
+     5.363749980460852
+    ]
+   },
+   "peak_mem_bs1_MB": 38.05419921875,
+   "latency_bs32": {
+    "median_ms": 20.471750001888722,
+    "repeat_range_ms": [
+     20.46670002164319,
+     20.479350059758872
+    ]
+   },
+   "peak_mem_bs32_MB": 234.38232421875,
+   "latency_subject27": {
+    "median_ms": 17.478449910413474,
+    "repeat_range_ms": [
+     17.473200045060366,
+     17.4836500082165
+    ]
+   },
+   "peak_mem_subject27_MB": 202.28076171875,
+   "throughput_img_s": 1563.1296785593652
+  },
+  "densenet": {
+   "params_M": 6.956931,
+   "flops_G": 5.666281472,
+   "flops_top2_hypothetical_G": 5.666281472,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 10.388700000476092,
+    "repeat_range_ms": [
+     10.361500026192516,
+     10.78204991063103
+    ]
+   },
+   "peak_mem_bs1_MB": 55.08740234375,
+   "latency_bs32": {
+    "median_ms": 48.84010000387207,
+    "repeat_range_ms": [
+     48.756649950519204,
+     48.85160003323108
+    ]
+   },
+   "peak_mem_bs32_MB": 220.4462890625,
+   "latency_subject27": {
+    "median_ms": 42.036899947561324,
+    "repeat_range_ms": [
+     42.02334996080026,
+     42.04525001114234
+    ]
+   },
+   "peak_mem_subject27_MB": 194.3720703125,
+   "throughput_img_s": 655.1993136267744
+  },
+  "simplecnn": {
+   "params_M": 0.980739,
+   "flops_G": 1.70518272,
+   "flops_top2_hypothetical_G": 1.70518272,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 1.1327500105835497,
+    "repeat_range_ms": [
+     0.6217500194907188,
+     1.18090002797544
+    ]
+   },
+   "peak_mem_bs1_MB": 21.21240234375,
+   "latency_bs32": {
+    "median_ms": 13.758549990598112,
+    "repeat_range_ms": [
+     13.747300021350384,
+     13.767900003585964
+    ]
+   },
+   "peak_mem_bs32_MB": 253.12255859375,
+   "latency_subject27": {
+    "median_ms": 11.68100000359118,
+    "repeat_range_ms": [
+     11.673300003167242,
+     11.684749973937869
+    ]
+   },
+   "peak_mem_subject27_MB": 215.29833984375,
+   "throughput_img_s": 2325.8264876652815
+  },
+  "ghmoe": {
+   "params_M": 9.833691,
+   "flops_G": 4.361049216,
+   "flops_top2_hypothetical_G": 3.32059968,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 12.517900031525642,
+    "repeat_range_ms": [
+     11.904350016266108,
+     13.976200018078089
+    ]
+   },
+   "peak_mem_bs1_MB": 66.73974609375,
+   "latency_bs32": {
+    "median_ms": 31.086950039025396,
+    "repeat_range_ms": [
+     31.0769000207074,
+     31.113100005313754
+    ]
+   },
+   "peak_mem_bs32_MB": 141.36376953125,
+   "latency_subject27": {
+    "median_ms": 26.714199979323894,
+    "repeat_range_ms": [
+     26.71050000935793,
+     26.727700023911893
+    ]
+   },
+   "peak_mem_subject27_MB": 130.28515625,
+   "throughput_img_s": 1029.3708440303212
+  },
+  "ghmoe_conv": {
+   "params_M": 9.942195,
+   "flops_G": 4.529038464,
+   "flops_top2_hypothetical_G": 3.488588928,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 12.069149990566075,
+    "repeat_range_ms": [
+     11.982249969150871,
+     12.751200061757118
+    ]
+   },
+   "peak_mem_bs1_MB": 67.369140625,
+   "latency_bs32": {
+    "median_ms": 32.88674994837493,
+    "repeat_range_ms": [
+     32.87584998179227,
+     32.902700011618435
+    ]
+   },
+   "peak_mem_bs32_MB": 141.2587890625,
+   "latency_subject27": {
+    "median_ms": 28.181749919895083,
+    "repeat_range_ms": [
+     28.1746499822475,
+     28.18254998419434
+    ]
+   },
+   "peak_mem_subject27_MB": 130.91455078125,
+   "throughput_img_s": 973.0362547297336
+  },
+  "swin_dense": {
+   "params_M": 25.393765,
+   "flops_G": 13.01916288,
+   "flops_top2_hypothetical_G": 13.01916288,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution",
+    "aten.mm"
+   ],
+   "latency_bs1": {
+    "median_ms": 7.727899996098131,
+    "repeat_range_ms": [
+     7.542099978309125,
+     7.988500001374632
+    ]
+   },
+   "peak_mem_bs1_MB": 169.03369140625,
+   "latency_bs32": {
+    "median_ms": 81.26400003675371,
+    "repeat_range_ms": [
+     81.25779998954386,
+     81.27090003108606
+    ]
+   },
+   "peak_mem_bs32_MB": 566.375,
+   "latency_subject27": {
+    "median_ms": 68.95119999535382,
+    "repeat_range_ms": [
+     68.9354999922216,
+     68.95779998740181
+    ]
+   },
+   "peak_mem_subject27_MB": 500.65478515625,
+   "throughput_img_s": 393.7783026374186
+  },
+  "hybrid_nogate": {
+   "params_M": 25.098965,
+   "flops_G": 13.10671488,
+   "flops_top2_hypothetical_G": 11.719448832,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution",
+    "aten.mm"
+   ],
+   "latency_bs1": {
+    "median_ms": 10.844949982129037,
+    "repeat_range_ms": [
+     10.507250030059367,
+     11.248100025113672
+    ]
+   },
+   "peak_mem_bs1_MB": 169.2119140625,
+   "latency_bs32": {
+    "median_ms": 87.53270003944635,
+    "repeat_range_ms": [
+     87.51850004773587,
+     87.53854996757582
+    ]
+   },
+   "peak_mem_bs32_MB": 565.27880859375,
+   "latency_subject27": {
+    "median_ms": 74.14195005549118,
+    "repeat_range_ms": [
+     74.13090002955869,
+     74.15279996348545
+    ]
+   },
+   "peak_mem_subject27_MB": 500.62255859375,
+   "throughput_img_s": 365.57766395392
+  },
+  "hybrid_dense": {
+   "params_M": 24.203469,
+   "flops_G": 12.64247424,
+   "flops_top2_hypothetical_G": 12.64247424,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution",
+    "aten.mm"
+   ],
+   "latency_bs1": {
+    "median_ms": 9.501099935732782,
+    "repeat_range_ms": [
+     9.378299990203232,
+     10.692149982787669
+    ]
+   },
+   "peak_mem_bs1_MB": 164.0146484375,
+   "latency_bs32": {
+    "median_ms": 83.0697999917902,
+    "repeat_range_ms": [
+     83.05790007580072,
+     83.09129998087883
+    ]
+   },
+   "peak_mem_bs32_MB": 560.05810546875,
+   "latency_subject27": {
+    "median_ms": 70.19999995827675,
+    "repeat_range_ms": [
+     70.19599998602644,
+     70.20514999749139
+    ]
+   },
+   "peak_mem_subject27_MB": 493.87744140625,
+   "throughput_img_s": 385.2182141182784
+  },
+  "hybrid_nofusion": {
+   "params_M": 24.804053,
+   "flops_G": 12.876093696,
+   "flops_top2_hypothetical_G": 11.488827648,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution",
+    "aten.mm"
+   ],
+   "latency_bs1": {
+    "median_ms": 10.616900050081313,
+    "repeat_range_ms": [
+     10.375350015237927,
+     10.648899944499135
+    ]
+   },
+   "peak_mem_bs1_MB": 167.5009765625,
+   "latency_bs32": {
+    "median_ms": 86.69384999666363,
+    "repeat_range_ms": [
+     86.67920000152662,
+     86.707100039348
+    ]
+   },
+   "peak_mem_bs32_MB": 563.49755859375,
+   "latency_subject27": {
+    "median_ms": 73.45519994851202,
+    "repeat_range_ms": [
+     73.44634993933141,
+     73.45989998430014
+    ]
+   },
+   "peak_mem_subject27_MB": 499.43603515625,
+   "throughput_img_s": 369.11499490715323
+  },
+  "hybrid_nomonitor": {
+   "params_M": 23.767253,
+   "flops_G": 12.756642048,
+   "flops_top2_hypothetical_G": 11.369376,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.bmm",
+    "aten.convolution",
+    "aten.mm"
+   ],
+   "latency_bs1": {
+    "median_ms": 9.964000026229769,
+    "repeat_range_ms": [
+     9.892150002997369,
+     10.111399984452873
+    ]
+   },
+   "peak_mem_bs1_MB": 161.5234375,
+   "latency_bs32": {
+    "median_ms": 85.75929998187348,
+    "repeat_range_ms": [
+     85.74870001757517,
+     85.780999972485
+    ]
+   },
+   "peak_mem_bs32_MB": 556.37548828125,
+   "latency_subject27": {
+    "median_ms": 72.62974994955584,
+    "repeat_range_ms": [
+     72.61479995213449,
+     72.64245004625991
+    ]
+   },
+   "peak_mem_subject27_MB": 492.19384765625,
+   "throughput_img_s": 373.13737410127743
+  },
+  "vit_tiny_conv": {
+   "params_M": 5.633499,
+   "flops_G": 2.317309056,
+   "flops_top2_hypothetical_G": 2.317309056,
+   "flop_counted_ops": [
+    "aten.addmm",
+    "aten.convolution"
+   ],
+   "latency_bs1": {
+    "median_ms": 3.6266500246711075,
+    "repeat_range_ms": [
+     3.5871999571099877,
+     3.758649923838675
+    ]
+   },
+   "peak_mem_bs1_MB": 42.0380859375,
+   "latency_bs32": {
+    "median_ms": 13.81225005025044,
+    "repeat_range_ms": [
+     13.796899991575629,
+     13.835649937391281
+    ]
+   },
+   "peak_mem_bs32_MB": 95.62109375,
+   "latency_subject27": {
+    "median_ms": 11.941000004298985,
+    "repeat_range_ms": [
+     11.911399953532964,
+     11.977650050539523
+    ]
+   },
+   "peak_mem_subject27_MB": 88.1005859375,
+   "throughput_img_s": 2316.7840057615945
+  }
+ }
+}

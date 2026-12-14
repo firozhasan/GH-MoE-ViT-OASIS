@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_age60/resnet_leak-leaky_f0_s1] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=2688/480/408 subjects={'train': {'CDR0': 58, 'CDR0.5': 39, 'CDR1+': 15}, 'val': {'CDR0': 10, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 17, 'CDR0.5': 12, 'CDR1+': 5}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:98: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[kag_age60/resnet_leak-leaky_f0_s1] ep 01/30 loss=1.1167 val_acc=0.3792 val_F1=0.3110 20.5s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 02/30 loss=1.0649 val_acc=0.4062 val_F1=0.3255 20.6s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 03/30 loss=1.0063 val_acc=0.4354 val_F1=0.4198 20.4s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 04/30 loss=0.9421 val_acc=0.4188 val_F1=0.3196 20.6s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 05/30 loss=0.8884 val_acc=0.4375 val_F1=0.3866 20.7s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 06/30 loss=0.8240 val_acc=0.5667 val_F1=0.4932 20.5s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 07/30 loss=0.7691 val_acc=0.4562 val_F1=0.3935 20.6s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 08/30 loss=0.7245 val_acc=0.4125 val_F1=0.3216 20.3s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 09/30 loss=0.6622 val_acc=0.4688 val_F1=0.3935 20.7s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 10/30 loss=0.6476 val_acc=0.4729 val_F1=0.4650 20.5s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 11/30 loss=0.5939 val_acc=0.4896 val_F1=0.4272 20.5s
+[kag_age60/resnet_leak-leaky_f0_s1] ep 12/30 loss=0.5558 val_acc=0.4708 val_F1=0.4005 20.6s
+[kag_age60/resnet_leak-leaky_f0_s1] early stop at ep 12 (best ep 6, val F1 0.4932)
+[kag_age60/resnet_leak-leaky_f0_s1] TEST acc=0.5515 F1=0.5111 AUC=0.7156 | subject bal.acc=0.5690 F1=0.5071
+[kag_age60/resnet_leak-leaky_f0_s1] done

@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/efficientnet_f4] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:85: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/efficientnet_f4] ep 01/30 loss=2.5816 val_acc=0.4244 val_F1=0.4035 23.3s
+[t88m_age60/efficientnet_f4] ep 02/30 loss=1.5769 val_acc=0.4182 val_F1=0.3840 19.8s
+[t88m_age60/efficientnet_f4] ep 03/30 loss=1.1257 val_acc=0.4645 val_F1=0.4417 19.9s
+[t88m_age60/efficientnet_f4] ep 04/30 loss=0.8786 val_acc=0.4645 val_F1=0.4494 19.8s
+[t88m_age60/efficientnet_f4] ep 05/30 loss=0.7388 val_acc=0.4707 val_F1=0.4147 19.9s
+[t88m_age60/efficientnet_f4] ep 06/30 loss=0.5993 val_acc=0.4630 val_F1=0.4255 20.0s
+[t88m_age60/efficientnet_f4] ep 07/30 loss=0.5164 val_acc=0.4969 val_F1=0.4579 19.7s
+[t88m_age60/efficientnet_f4] ep 08/30 loss=0.4644 val_acc=0.4784 val_F1=0.4173 19.8s
+[t88m_age60/efficientnet_f4] ep 09/30 loss=0.4375 val_acc=0.4892 val_F1=0.4241 19.8s
+[t88m_age60/efficientnet_f4] ep 10/30 loss=0.3944 val_acc=0.5000 val_F1=0.4161 19.4s
+[t88m_age60/efficientnet_f4] ep 11/30 loss=0.3612 val_acc=0.4660 val_F1=0.3893 19.8s
+[t88m_age60/efficientnet_f4] ep 12/30 loss=0.3308 val_acc=0.4815 val_F1=0.3983 19.8s
+[t88m_age60/efficientnet_f4] ep 13/30 loss=0.3162 val_acc=0.5015 val_F1=0.4290 19.6s
+[t88m_age60/efficientnet_f4] early stop at ep 13 (best ep 7, val F1 0.4579)
+[t88m_age60/efficientnet_f4] TEST acc=0.4587 F1=0.4119 AUC=0.6212 | subject bal.acc=0.4344 F1=0.4294
+[t88m_age60/efficientnet_f4] done

@@ -1,0 +1,37 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_resnet_s0] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1}  slices train/val/test=4542/973/973  subjects={'train': 344, 'val': 260, 'test': 267}
+E:\FH\others\GH-MoE-ViT\src\train_subject.py:184: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[oasis_resnet_s0] ep 01/30  loss=1.3465  val_acc=0.3279  val_F1=0.3244  35.0s
+[oasis_resnet_s0] ep 02/30  loss=1.0527  val_acc=0.5694  val_F1=0.5735  34.9s
+[oasis_resnet_s0] ep 03/30  loss=0.8542  val_acc=0.6763  val_F1=0.7104  34.9s
+[oasis_resnet_s0] ep 04/30  loss=0.7324  val_acc=0.7246  val_F1=0.7656  34.8s
+[oasis_resnet_s0] ep 05/30  loss=0.6585  val_acc=0.6372  val_F1=0.6840  34.7s
+[oasis_resnet_s0] ep 06/30  loss=0.5996  val_acc=0.7677  val_F1=0.7964  35.0s
+[oasis_resnet_s0] ep 07/30  loss=0.5399  val_acc=0.8314  val_F1=0.8525  34.9s
+[oasis_resnet_s0] ep 08/30  loss=0.4955  val_acc=0.8140  val_F1=0.8408  34.9s
+[oasis_resnet_s0] ep 09/30  loss=0.4744  val_acc=0.8397  val_F1=0.8596  35.1s
+[oasis_resnet_s0] ep 10/30  loss=0.4477  val_acc=0.8140  val_F1=0.8427  34.9s
+[oasis_resnet_s0] ep 11/30  loss=0.4180  val_acc=0.8469  val_F1=0.8718  34.9s
+[oasis_resnet_s0] ep 12/30  loss=0.4126  val_acc=0.8386  val_F1=0.8653  35.3s
+[oasis_resnet_s0] ep 13/30  loss=0.4007  val_acc=0.8633  val_F1=0.8842  35.0s
+[oasis_resnet_s0] ep 14/30  loss=0.3928  val_acc=0.8613  val_F1=0.8855  34.9s
+[oasis_resnet_s0] ep 15/30  loss=0.3692  val_acc=0.8510  val_F1=0.8720  35.1s
+[oasis_resnet_s0] ep 16/30  loss=0.3632  val_acc=0.8715  val_F1=0.8928  34.8s
+[oasis_resnet_s0] ep 17/30  loss=0.3546  val_acc=0.8695  val_F1=0.8923  34.9s
+[oasis_resnet_s0] ep 18/30  loss=0.3530  val_acc=0.8551  val_F1=0.8793  35.0s
+[oasis_resnet_s0] ep 19/30  loss=0.3423  val_acc=0.8664  val_F1=0.8896  34.8s
+[oasis_resnet_s0] ep 20/30  loss=0.3418  val_acc=0.8684  val_F1=0.8899  35.0s
+[oasis_resnet_s0] ep 21/30  loss=0.3318  val_acc=0.8777  val_F1=0.8977  35.0s
+[oasis_resnet_s0] ep 22/30  loss=0.3333  val_acc=0.8859  val_F1=0.9049  34.7s
+[oasis_resnet_s0] ep 23/30  loss=0.3289  val_acc=0.8828  val_F1=0.9017  35.0s
+[oasis_resnet_s0] ep 24/30  loss=0.3277  val_acc=0.8983  val_F1=0.9152  35.0s
+[oasis_resnet_s0] ep 25/30  loss=0.3291  val_acc=0.8828  val_F1=0.9024  34.9s
+[oasis_resnet_s0] ep 26/30  loss=0.3275  val_acc=0.8931  val_F1=0.9108  34.9s
+[oasis_resnet_s0] ep 27/30  loss=0.3239  val_acc=0.9013  val_F1=0.9172  35.0s
+[oasis_resnet_s0] ep 28/30  loss=0.3229  val_acc=0.8859  val_F1=0.9032  35.1s
+[oasis_resnet_s0] ep 29/30  loss=0.3227  val_acc=0.8911  val_F1=0.9090  34.8s
+[oasis_resnet_s0] ep 30/30  loss=0.3234  val_acc=0.8941  val_F1=0.9118  34.7s
+[oasis_resnet_s0] TEST acc=0.8900 F1=0.9093 AUC=0.9801 | subject acc=0.9026 F1=0.9159 | 3-class F1=0.8826
+[oasis_resnet_s0] done

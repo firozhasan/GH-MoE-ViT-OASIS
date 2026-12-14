@@ -1,0 +1,28 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88u_age60/hybrid_f3] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88u_age60/hybrid_f3] ep 01/30 loss=1.1098 val_acc=0.3503 val_F1=0.2804 41.3s
+[t88u_age60/hybrid_f3] ep 02/30 loss=0.9297 val_acc=0.2577 val_F1=0.2576 41.1s
+[t88u_age60/hybrid_f3] ep 03/30 loss=0.7766 val_acc=0.2793 val_F1=0.2750 41.1s
+[t88u_age60/hybrid_f3] ep 04/30 loss=0.6635 val_acc=0.5077 val_F1=0.4572 40.7s
+[t88u_age60/hybrid_f3] ep 05/30 loss=0.5477 val_acc=0.3904 val_F1=0.3743 41.3s
+[t88u_age60/hybrid_f3] ep 06/30 loss=0.4668 val_acc=0.5031 val_F1=0.4411 41.1s
+[t88u_age60/hybrid_f3] ep 07/30 loss=0.3928 val_acc=0.5247 val_F1=0.4010 41.1s
+[t88u_age60/hybrid_f3] ep 08/30 loss=0.3531 val_acc=0.4969 val_F1=0.3870 41.3s
+[t88u_age60/hybrid_f3] ep 09/30 loss=0.3429 val_acc=0.5556 val_F1=0.4878 41.4s
+[t88u_age60/hybrid_f3] ep 10/30 loss=0.3216 val_acc=0.5370 val_F1=0.5032 41.1s
+[t88u_age60/hybrid_f3] ep 11/30 loss=0.3034 val_acc=0.5386 val_F1=0.4603 41.2s
+[t88u_age60/hybrid_f3] ep 12/30 loss=0.2993 val_acc=0.5154 val_F1=0.4339 41.3s
+[t88u_age60/hybrid_f3] ep 13/30 loss=0.2834 val_acc=0.4769 val_F1=0.4338 41.2s
+[t88u_age60/hybrid_f3] ep 14/30 loss=0.2679 val_acc=0.5185 val_F1=0.4313 41.3s
+[t88u_age60/hybrid_f3] ep 15/30 loss=0.2651 val_acc=0.5077 val_F1=0.4652 41.2s
+[t88u_age60/hybrid_f3] ep 16/30 loss=0.2610 val_acc=0.5725 val_F1=0.5259 41.1s
+[t88u_age60/hybrid_f3] ep 17/30 loss=0.2633 val_acc=0.5015 val_F1=0.3974 41.5s
+[t88u_age60/hybrid_f3] ep 18/30 loss=0.2511 val_acc=0.5664 val_F1=0.4804 41.1s
+[t88u_age60/hybrid_f3] ep 19/30 loss=0.2428 val_acc=0.5417 val_F1=0.4877 41.3s
+[t88u_age60/hybrid_f3] ep 20/30 loss=0.2366 val_acc=0.5077 val_F1=0.4773 41.0s
+[t88u_age60/hybrid_f3] ep 21/30 loss=0.2401 val_acc=0.5000 val_F1=0.4529 41.2s
+[t88u_age60/hybrid_f3] ep 22/30 loss=0.2407 val_acc=0.5509 val_F1=0.4582 41.0s
+[t88u_age60/hybrid_f3] early stop at ep 22 (best ep 16, val F1 0.5259)
+[t88u_age60/hybrid_f3] TEST acc=0.5290 F1=0.5321 AUC=0.7261 | subject bal.acc=0.6057 F1=0.5790
+[t88u_age60/hybrid_f3] done

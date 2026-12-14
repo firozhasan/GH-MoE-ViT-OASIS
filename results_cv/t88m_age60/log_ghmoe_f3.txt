@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/ghmoe_f3] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/ghmoe_f3] ep 01/40 loss=1.1259 val_acc=0.2377 val_F1=0.1822 21.3s
+[t88m_age60/ghmoe_f3] ep 02/40 loss=1.1264 val_acc=0.1960 val_F1=0.1500 20.7s
+[t88m_age60/ghmoe_f3] ep 03/40 loss=1.1217 val_acc=0.5031 val_F1=0.4134 20.8s
+[t88m_age60/ghmoe_f3] ep 04/40 loss=1.1164 val_acc=0.3549 val_F1=0.3083 20.6s
+[t88m_age60/ghmoe_f3] ep 05/40 loss=1.1185 val_acc=0.3086 val_F1=0.2749 20.8s
+[t88m_age60/ghmoe_f3] ep 06/40 loss=1.1104 val_acc=0.2701 val_F1=0.2469 20.6s
+[t88m_age60/ghmoe_f3] ep 07/40 loss=1.0997 val_acc=0.4614 val_F1=0.4557 20.6s
+[t88m_age60/ghmoe_f3] ep 08/40 loss=1.0787 val_acc=0.3272 val_F1=0.3123 20.8s
+[t88m_age60/ghmoe_f3] ep 09/40 loss=1.0908 val_acc=0.2222 val_F1=0.1773 20.7s
+[t88m_age60/ghmoe_f3] ep 10/40 loss=1.0782 val_acc=0.3642 val_F1=0.3561 20.6s
+[t88m_age60/ghmoe_f3] ep 11/40 loss=1.0844 val_acc=0.3843 val_F1=0.3627 20.7s
+[t88m_age60/ghmoe_f3] ep 12/40 loss=1.0819 val_acc=0.3534 val_F1=0.3450 21.1s
+[t88m_age60/ghmoe_f3] ep 13/40 loss=1.0897 val_acc=0.1698 val_F1=0.0999 20.6s
+[t88m_age60/ghmoe_f3] ep 14/40 loss=1.0798 val_acc=0.2068 val_F1=0.1645 21.0s
+[t88m_age60/ghmoe_f3] ep 15/40 loss=1.0742 val_acc=0.3796 val_F1=0.3593 20.9s
+[t88m_age60/ghmoe_f3] early stop at ep 15 (best ep 7, val F1 0.4557)
+[t88m_age60/ghmoe_f3] TEST acc=0.4862 F1=0.4589 AUC=0.6455 | subject bal.acc=0.5246 F1=0.5152
+[t88m_age60/ghmoe_f3] done

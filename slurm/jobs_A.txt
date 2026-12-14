@@ -1,0 +1,25 @@
+$PY -u src/train_ra1.py --head ordinal --arch resnet --fold 0
+$PY -u src/train_ra1.py --mil --arch resnet --fold 0
+$PY -u src/train_ra1.py --head ordinal --arch resnet --fold 1
+$PY -u src/train_ra1.py --head ordinal --arch resnet --fold 2
+$PY -u src/train_ra1.py --head ordinal --arch resnet --fold 3
+$PY -u src/train_ra1.py --head ordinal --arch resnet --fold 4
+$PY -u src/train_ra1.py --mil --arch resnet --fold 1
+$PY -u src/train_ra1.py --mil --arch resnet --fold 2
+$PY -u src/train_ra1.py --mil --arch resnet --fold 3
+$PY -u src/train_ra1.py --mil --arch resnet --fold 4
+$PY -u src/train_ra1.py --head ordinal --arch hybrid --fold 0
+$PY -u src/train_ra1.py --head ordinal --arch hybrid --fold 1
+$PY -u src/train_ra1.py --head ordinal --arch hybrid --fold 2
+$PY -u src/train_ra1.py --head ordinal --arch hybrid --fold 3
+$PY -u src/train_ra1.py --head ordinal --arch hybrid --fold 4
+$PY -u src/train_ra1.py --mil --arch hybrid --fold 0
+$PY -u src/train_ra1.py --mil --arch hybrid --fold 1
+$PY -u src/train_ra1.py --mil --arch hybrid --fold 2
+$PY -u src/train_ra1.py --mil --arch hybrid --fold 3
+$PY -u src/train_ra1.py --mil --arch hybrid --fold 4
+$PY -u src/train_ra1.py --head ordinal --arch swin_dense --fold 0
+$PY -u src/train_ra1.py --head ordinal --arch swin_dense --fold 1
+$PY -u src/train_ra1.py --head ordinal --arch swin_dense --fold 2
+$PY -u src/train_ra1.py --head ordinal --arch swin_dense --fold 3
+$PY -u src/train_ra1.py --head ordinal --arch swin_dense --fold 4

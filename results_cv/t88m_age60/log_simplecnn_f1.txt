@@ -1,0 +1,22 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/simplecnn_f1] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/simplecnn_f1] ep 01/40 loss=1.0882 val_acc=0.2191 val_F1=0.1683 15.3s
+[t88m_age60/simplecnn_f1] ep 02/40 loss=1.0527 val_acc=0.1744 val_F1=0.1060 14.9s
+[t88m_age60/simplecnn_f1] ep 03/40 loss=1.0455 val_acc=0.1667 val_F1=0.0952 14.8s
+[t88m_age60/simplecnn_f1] ep 04/40 loss=1.0341 val_acc=0.3673 val_F1=0.3433 15.0s
+[t88m_age60/simplecnn_f1] ep 05/40 loss=1.0286 val_acc=0.5015 val_F1=0.2255 14.9s
+[t88m_age60/simplecnn_f1] ep 06/40 loss=1.0096 val_acc=0.2238 val_F1=0.1825 15.1s
+[t88m_age60/simplecnn_f1] ep 07/40 loss=0.9920 val_acc=0.4738 val_F1=0.3720 15.3s
+[t88m_age60/simplecnn_f1] ep 08/40 loss=1.0003 val_acc=0.4290 val_F1=0.4247 14.8s
+[t88m_age60/simplecnn_f1] ep 09/40 loss=0.9919 val_acc=0.4691 val_F1=0.3925 14.7s
+[t88m_age60/simplecnn_f1] ep 10/40 loss=0.9701 val_acc=0.5293 val_F1=0.3122 14.8s
+[t88m_age60/simplecnn_f1] ep 11/40 loss=0.9548 val_acc=0.1713 val_F1=0.1017 14.7s
+[t88m_age60/simplecnn_f1] ep 12/40 loss=0.9486 val_acc=0.3287 val_F1=0.2892 14.9s
+[t88m_age60/simplecnn_f1] ep 13/40 loss=0.9294 val_acc=0.3580 val_F1=0.3168 14.7s
+[t88m_age60/simplecnn_f1] ep 14/40 loss=0.9135 val_acc=0.2515 val_F1=0.1995 14.8s
+[t88m_age60/simplecnn_f1] ep 15/40 loss=0.9129 val_acc=0.1821 val_F1=0.1213 15.1s
+[t88m_age60/simplecnn_f1] ep 16/40 loss=0.8851 val_acc=0.5201 val_F1=0.2745 15.1s
+[t88m_age60/simplecnn_f1] early stop at ep 16 (best ep 8, val F1 0.4247)
+[t88m_age60/simplecnn_f1] TEST acc=0.4370 F1=0.4159 AUC=0.7046 | subject bal.acc=0.5071 F1=0.3557
+[t88m_age60/simplecnn_f1] done

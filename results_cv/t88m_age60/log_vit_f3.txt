@@ -1,0 +1,15 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/vit_f3] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:85: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/vit_f3] ep 01/30 loss=1.0923 val_acc=0.5262 val_F1=0.5046 23.7s
+[t88m_age60/vit_f3] ep 02/30 loss=0.9859 val_acc=0.5463 val_F1=0.4737 23.3s
+[t88m_age60/vit_f3] ep 03/30 loss=0.9107 val_acc=0.4506 val_F1=0.4573 23.4s
+[t88m_age60/vit_f3] ep 04/30 loss=0.8067 val_acc=0.4244 val_F1=0.4190 23.3s
+[t88m_age60/vit_f3] ep 05/30 loss=0.6955 val_acc=0.4660 val_F1=0.4307 23.5s
+[t88m_age60/vit_f3] ep 06/30 loss=0.6269 val_acc=0.4892 val_F1=0.4603 23.4s
+[t88m_age60/vit_f3] ep 07/30 loss=0.5578 val_acc=0.5015 val_F1=0.4503 23.4s
+[t88m_age60/vit_f3] early stop at ep 7 (best ep 1, val F1 0.5046)
+[t88m_age60/vit_f3] TEST acc=0.5119 F1=0.4929 AUC=0.6866 | subject bal.acc=0.5756 F1=0.5642
+[t88m_age60/vit_f3] done

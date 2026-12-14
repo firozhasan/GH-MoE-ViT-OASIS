@@ -1,0 +1,19 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/swin_dense_f0_r1] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/swin_dense_f0_r1] ep 01/30 loss=1.1012 val_acc=0.4136 val_F1=0.4013 38.4s
+[t88m_age60/swin_dense_f0_r1] ep 02/30 loss=0.9425 val_acc=0.4954 val_F1=0.4370 38.1s
+[t88m_age60/swin_dense_f0_r1] ep 03/30 loss=0.8427 val_acc=0.4907 val_F1=0.3809 37.9s
+[t88m_age60/swin_dense_f0_r1] ep 04/30 loss=0.8049 val_acc=0.5216 val_F1=0.3776 37.8s
+[t88m_age60/swin_dense_f0_r1] ep 05/30 loss=0.7419 val_acc=0.4907 val_F1=0.3701 37.8s
+[t88m_age60/swin_dense_f0_r1] ep 06/30 loss=0.7070 val_acc=0.4907 val_F1=0.4534 37.9s
+[t88m_age60/swin_dense_f0_r1] ep 07/30 loss=0.6869 val_acc=0.5231 val_F1=0.4829 37.9s
+[t88m_age60/swin_dense_f0_r1] ep 08/30 loss=0.6224 val_acc=0.4846 val_F1=0.3499 38.5s
+[t88m_age60/swin_dense_f0_r1] ep 09/30 loss=0.5608 val_acc=0.4907 val_F1=0.3851 38.5s
+[t88m_age60/swin_dense_f0_r1] ep 10/30 loss=0.5080 val_acc=0.5031 val_F1=0.4035 38.4s
+[t88m_age60/swin_dense_f0_r1] ep 11/30 loss=0.4623 val_acc=0.5031 val_F1=0.3866 38.4s
+[t88m_age60/swin_dense_f0_r1] ep 12/30 loss=0.4354 val_acc=0.4830 val_F1=0.3697 38.7s
+[t88m_age60/swin_dense_f0_r1] ep 13/30 loss=0.3880 val_acc=0.5370 val_F1=0.4227 38.8s
+[t88m_age60/swin_dense_f0_r1] early stop at ep 13 (best ep 7, val F1 0.4829)
+[t88m_age60/swin_dense_f0_r1] TEST acc=0.4843 F1=0.4560 AUC=0.6466 | subject bal.acc=0.4587 F1=0.4413
+[t88m_age60/swin_dense_f0_r1] done

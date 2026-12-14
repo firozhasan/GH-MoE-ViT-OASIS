@@ -1,0 +1,1 @@
+$PY src/external_ra1.py && $PY src/train_vol3d.py --external

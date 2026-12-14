@@ -1,0 +1,24 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_all/hybrid_f0] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=5640/1008/1680 subjects={'train': {'CDR0': 180, 'CDR0.5': 40, 'CDR1+': 15}, 'val': {'CDR0': 32, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 54, 'CDR0.5': 11, 'CDR1+': 5}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[kag_all/hybrid_f0] ep 01/30 loss=1.1180 val_acc=0.6131 val_F1=0.4684 84.6s
+[kag_all/hybrid_f0] ep 02/30 loss=0.9025 val_acc=0.7202 val_F1=0.4576 63.1s
+[kag_all/hybrid_f0] ep 03/30 loss=0.7775 val_acc=0.6260 val_F1=0.4730 62.9s
+[kag_all/hybrid_f0] ep 04/30 loss=0.6836 val_acc=0.6766 val_F1=0.4926 63.4s
+[kag_all/hybrid_f0] ep 05/30 loss=0.6191 val_acc=0.7054 val_F1=0.4781 63.6s
+[kag_all/hybrid_f0] ep 06/30 loss=0.5968 val_acc=0.7808 val_F1=0.5323 63.4s
+[kag_all/hybrid_f0] ep 07/30 loss=0.5370 val_acc=0.7669 val_F1=0.4645 63.5s
+[kag_all/hybrid_f0] ep 08/30 loss=0.5112 val_acc=0.7758 val_F1=0.5409 63.5s
+[kag_all/hybrid_f0] ep 09/30 loss=0.4919 val_acc=0.7728 val_F1=0.4810 63.5s
+[kag_all/hybrid_f0] ep 10/30 loss=0.4787 val_acc=0.7808 val_F1=0.5390 63.2s
+[kag_all/hybrid_f0] ep 11/30 loss=0.4565 val_acc=0.7778 val_F1=0.5474 63.4s
+[kag_all/hybrid_f0] ep 12/30 loss=0.4490 val_acc=0.7698 val_F1=0.5051 63.0s
+[kag_all/hybrid_f0] ep 13/30 loss=0.4354 val_acc=0.7431 val_F1=0.4873 63.2s
+[kag_all/hybrid_f0] ep 14/30 loss=0.4320 val_acc=0.7569 val_F1=0.4878 63.2s
+[kag_all/hybrid_f0] ep 15/30 loss=0.4311 val_acc=0.7609 val_F1=0.4907 63.4s
+[kag_all/hybrid_f0] ep 16/30 loss=0.4171 val_acc=0.7569 val_F1=0.4750 63.4s
+[kag_all/hybrid_f0] ep 17/30 loss=0.4110 val_acc=0.7679 val_F1=0.5114 63.5s
+[kag_all/hybrid_f0] early stop at ep 17 (best ep 11, val F1 0.5474)
+[kag_all/hybrid_f0] TEST acc=0.7923 F1=0.5221 AUC=0.6819 | subject bal.acc=0.5391 F1=0.5566
+[kag_all/hybrid_f0] done

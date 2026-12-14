@@ -1,0 +1,17 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/resnet_f4_s1] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:98: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[t88m_age60/resnet_f4_s1] ep 01/30 loss=1.0946 val_acc=0.3534 val_F1=0.2335 27.0s
+[t88m_age60/resnet_f4_s1] ep 02/30 loss=1.0101 val_acc=0.4985 val_F1=0.4600 26.3s
+[t88m_age60/resnet_f4_s1] ep 03/30 loss=0.9518 val_acc=0.5108 val_F1=0.4133 26.5s
+[t88m_age60/resnet_f4_s1] ep 04/30 loss=0.8765 val_acc=0.4799 val_F1=0.4579 26.9s
+[t88m_age60/resnet_f4_s1] ep 05/30 loss=0.8235 val_acc=0.4707 val_F1=0.4509 26.6s
+[t88m_age60/resnet_f4_s1] ep 06/30 loss=0.7901 val_acc=0.4784 val_F1=0.4430 26.8s
+[t88m_age60/resnet_f4_s1] ep 07/30 loss=0.7362 val_acc=0.4398 val_F1=0.4185 26.8s
+[t88m_age60/resnet_f4_s1] ep 08/30 loss=0.7154 val_acc=0.4861 val_F1=0.4247 26.8s
+[t88m_age60/resnet_f4_s1] early stop at ep 8 (best ep 2, val F1 0.4600)
+[t88m_age60/resnet_f4_s1] TEST acc=0.4615 F1=0.4183 AUC=0.6589 | subject bal.acc=0.5455 F1=0.4947
+[t88m_age60/resnet_f4_s1] done

@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_age60/resnet_f1] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=2712/480/792 subjects={'train': {'CDR0': 58, 'CDR0.5': 39, 'CDR1+': 16}, 'val': {'CDR0': 10, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 17, 'CDR0.5': 12, 'CDR1+': 4}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:85: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[kag_age60/resnet_f1] ep 01/30 loss=1.1160 val_acc=0.1500 val_F1=0.0922 19.7s
+[kag_age60/resnet_f1] ep 02/30 loss=1.0771 val_acc=0.3937 val_F1=0.3916 19.6s
+[kag_age60/resnet_f1] ep 03/30 loss=0.9991 val_acc=0.4729 val_F1=0.4481 19.4s
+[kag_age60/resnet_f1] ep 04/30 loss=0.9240 val_acc=0.4583 val_F1=0.4375 19.5s
+[kag_age60/resnet_f1] ep 05/30 loss=0.8482 val_acc=0.4313 val_F1=0.4060 19.5s
+[kag_age60/resnet_f1] ep 06/30 loss=0.7647 val_acc=0.4833 val_F1=0.4735 19.3s
+[kag_age60/resnet_f1] ep 07/30 loss=0.7233 val_acc=0.4604 val_F1=0.4495 19.6s
+[kag_age60/resnet_f1] ep 08/30 loss=0.6471 val_acc=0.4313 val_F1=0.3740 19.5s
+[kag_age60/resnet_f1] ep 09/30 loss=0.5804 val_acc=0.4562 val_F1=0.4371 19.7s
+[kag_age60/resnet_f1] ep 10/30 loss=0.5404 val_acc=0.4750 val_F1=0.4246 19.4s
+[kag_age60/resnet_f1] ep 11/30 loss=0.4984 val_acc=0.3438 val_F1=0.2331 19.6s
+[kag_age60/resnet_f1] ep 12/30 loss=0.4691 val_acc=0.4479 val_F1=0.3827 19.7s
+[kag_age60/resnet_f1] early stop at ep 12 (best ep 6, val F1 0.4735)
+[kag_age60/resnet_f1] TEST acc=0.4697 F1=0.4462 AUC=0.6794 | subject bal.acc=0.6176 F1=0.4872
+[kag_age60/resnet_f1] done

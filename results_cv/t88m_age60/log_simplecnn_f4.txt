@@ -1,0 +1,27 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/simplecnn_f4] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/simplecnn_f4] ep 01/40 loss=1.0539 val_acc=0.3519 val_F1=0.2818 15.4s
+[t88m_age60/simplecnn_f4] ep 02/40 loss=1.0073 val_acc=0.5000 val_F1=0.2222 15.0s
+[t88m_age60/simplecnn_f4] ep 03/40 loss=0.9814 val_acc=0.3565 val_F1=0.2744 15.0s
+[t88m_age60/simplecnn_f4] ep 04/40 loss=0.9541 val_acc=0.4954 val_F1=0.2208 14.9s
+[t88m_age60/simplecnn_f4] ep 05/40 loss=0.9476 val_acc=0.2068 val_F1=0.1749 15.2s
+[t88m_age60/simplecnn_f4] ep 06/40 loss=0.9383 val_acc=0.3148 val_F1=0.3091 15.0s
+[t88m_age60/simplecnn_f4] ep 07/40 loss=0.9179 val_acc=0.4614 val_F1=0.4131 14.9s
+[t88m_age60/simplecnn_f4] ep 08/40 loss=0.9164 val_acc=0.3673 val_F1=0.2532 14.9s
+[t88m_age60/simplecnn_f4] ep 09/40 loss=0.9024 val_acc=0.5062 val_F1=0.2528 15.1s
+[t88m_age60/simplecnn_f4] ep 10/40 loss=0.8870 val_acc=0.2978 val_F1=0.2621 15.3s
+[t88m_age60/simplecnn_f4] ep 11/40 loss=0.8826 val_acc=0.5031 val_F1=0.2319 15.0s
+[t88m_age60/simplecnn_f4] ep 12/40 loss=0.8647 val_acc=0.4213 val_F1=0.4008 15.0s
+[t88m_age60/simplecnn_f4] ep 13/40 loss=0.8420 val_acc=0.4090 val_F1=0.4155 15.1s
+[t88m_age60/simplecnn_f4] ep 14/40 loss=0.8319 val_acc=0.2176 val_F1=0.1885 15.0s
+[t88m_age60/simplecnn_f4] ep 15/40 loss=0.8211 val_acc=0.5046 val_F1=0.2336 15.1s
+[t88m_age60/simplecnn_f4] ep 16/40 loss=0.8149 val_acc=0.4244 val_F1=0.3102 15.2s
+[t88m_age60/simplecnn_f4] ep 17/40 loss=0.7946 val_acc=0.3719 val_F1=0.3187 15.2s
+[t88m_age60/simplecnn_f4] ep 18/40 loss=0.7889 val_acc=0.1806 val_F1=0.1231 15.3s
+[t88m_age60/simplecnn_f4] ep 19/40 loss=0.7710 val_acc=0.5000 val_F1=0.2222 14.9s
+[t88m_age60/simplecnn_f4] ep 20/40 loss=0.7648 val_acc=0.5123 val_F1=0.2916 15.2s
+[t88m_age60/simplecnn_f4] ep 21/40 loss=0.7406 val_acc=0.4136 val_F1=0.3040 15.2s
+[t88m_age60/simplecnn_f4] early stop at ep 21 (best ep 13, val F1 0.4155)
+[t88m_age60/simplecnn_f4] TEST acc=0.3181 F1=0.3129 AUC=0.6018 | subject bal.acc=0.4069 F1=0.2978
+[t88m_age60/simplecnn_f4] done

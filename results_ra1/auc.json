@@ -1,0 +1,474 @@
+{
+ "models": {
+  "densenet": {
+   "subject_binary_cdr0_vs_gt0": 0.7340816326530613,
+   "subject_ovr": [
+    0.7340816326530611,
+    0.5145089285714286,
+    0.8109126984126984
+   ],
+   "subject_ovr_macro": 0.6865010865457294,
+   "slice_binary_cdr0_vs_gt0": 0.6975938523557571,
+   "slice_ovr": [
+    0.6975938523557572,
+    0.5235768175582991,
+    0.7305354148975548
+   ],
+   "slice_ovr_macro": 0.6505686949372037
+  },
+  "efficientnet": {
+   "subject_binary_cdr0_vs_gt0": 0.7670408163265308,
+   "subject_ovr": [
+    0.7670408163265307,
+    0.5986607142857143,
+    0.797420634920635
+   ],
+   "subject_ovr_macro": 0.7210407218442932,
+   "slice_binary_cdr0_vs_gt0": 0.6819897959183673,
+   "slice_ovr": [
+    0.6819897259315248,
+    0.5624891301685283,
+    0.6765247022448668
+   ],
+   "slice_ovr_macro": 0.6403345194483067
+  },
+  "ghmoe_conv": {
+   "subject_binary_cdr0_vs_gt0": 0.7168367346938775,
+   "subject_ovr": [
+    0.7168367346938775,
+    0.5305803571428572,
+    0.7765873015873016
+   ],
+   "subject_ovr_macro": 0.6746681311413454,
+   "slice_binary_cdr0_vs_gt0": 0.6949271436969849,
+   "slice_ovr": [
+    0.694927143696985,
+    0.5376619757985498,
+    0.7527252487643434
+   ],
+   "slice_ovr_macro": 0.661771456086626
+  },
+  "ghmoe": {
+   "subject_binary_cdr0_vs_gt0": 0.641734693877551,
+   "subject_ovr": [
+    0.641734693877551,
+    0.5072544642857143,
+    0.7285714285714285
+   ],
+   "subject_ovr_macro": 0.6258535289115646,
+   "slice_binary_cdr0_vs_gt0": 0.6034616892024299,
+   "slice_ovr": [
+    0.6034616892024299,
+    0.49924998162845385,
+    0.6825504332963181
+   ],
+   "slice_ovr_macro": 0.5950873680424006
+  },
+  "hybrid_dense": {
+   "subject_binary_cdr0_vs_gt0": 0.7403061224489795,
+   "subject_ovr": [
+    0.7403061224489795,
+    0.5612723214285714,
+    0.7676587301587302
+   ],
+   "subject_ovr_macro": 0.6897457246787604,
+   "slice_binary_cdr0_vs_gt0": 0.6968361747991377,
+   "slice_ovr": [
+    0.6968361747991378,
+    0.5439596652704292,
+    0.6884561369129271
+   ],
+   "slice_ovr_macro": 0.6430839923274981
+  },
+  "hybrid": {
+   "subject_binary_cdr0_vs_gt0": 0.7464285714285713,
+   "subject_ovr": [
+    0.7464285714285713,
+    0.5541294642857143,
+    0.7587301587301587
+   ],
+   "subject_ovr_macro": 0.6864293981481481,
+   "slice_binary_cdr0_vs_gt0": 0.7033175862937768,
+   "slice_ovr": [
+    0.7033175163069343,
+    0.5299447781941995,
+    0.712810275001633
+   ],
+   "slice_ovr_macro": 0.6486908565009223
+  },
+  "hybrid_nofusion": {
+   "subject_binary_cdr0_vs_gt0": 0.7535714285714286,
+   "subject_ovr": [
+    0.7535714285714286,
+    0.5316964285714285,
+    0.7859126984126984
+   ],
+   "subject_ovr_macro": 0.6903935185185185,
+   "slice_binary_cdr0_vs_gt0": 0.7074410010917948,
+   "slice_ovr": [
+    0.7074410010917949,
+    0.5246814067705271,
+    0.7314533117773859
+   ],
+   "slice_ovr_macro": 0.6545252398799026
+  },
+  "hybrid_nogate": {
+   "subject_binary_cdr0_vs_gt0": 0.7398979591836734,
+   "subject_ovr": [
+    0.7398979591836735,
+    0.5556919642857142,
+    0.7823412698412698
+   ],
+   "subject_ovr_macro": 0.6926437311035526,
+   "slice_binary_cdr0_vs_gt0": 0.7037580834803057,
+   "slice_ovr": [
+    0.7037580134934632,
+    0.5446424744023124,
+    0.7229285061075185
+   ],
+   "slice_ovr_macro": 0.6571096646677647
+  },
+  "hybrid_nomonitor": {
+   "subject_binary_cdr0_vs_gt0": 0.7228571428571429,
+   "subject_ovr": [
+    0.7228571428571429,
+    0.5292410714285715,
+    0.8025793650793651
+   ],
+   "subject_ovr_macro": 0.6848925264550264,
+   "slice_binary_cdr0_vs_gt0": 0.6954871784104588,
+   "slice_ovr": [
+    0.6954872483973012,
+    0.5214109653635117,
+    0.7522418729723257
+   ],
+   "slice_ovr_macro": 0.6563800289110463
+  },
+  "hybrid_reg": {
+   "subject_binary_cdr0_vs_gt0": 0.748061224489796,
+   "subject_ovr": [
+    0.748061224489796,
+    0.5348214285714286,
+    0.8188492063492063
+   ],
+   "subject_ovr_macro": 0.7005772864701436,
+   "slice_binary_cdr0_vs_gt0": 0.7174793538814703,
+   "slice_ovr": [
+    0.7174793538814703,
+    0.5240762939692338,
+    0.7609967992684042
+   ],
+   "slice_ovr_macro": 0.6675174823730362
+  },
+  "maxvit": {
+   "subject_binary_cdr0_vs_gt0": 0.7193877551020408,
+   "subject_ovr": [
+    0.7193877551020408,
+    0.5459821428571427,
+    0.7831349206349207
+   ],
+   "subject_ovr_macro": 0.6828349395313681,
+   "slice_binary_cdr0_vs_gt0": 0.6780917387531145,
+   "slice_ovr": [
+    0.6780917387531145,
+    0.5267722418185381,
+    0.7057134147669127
+   ],
+   "slice_ovr_macro": 0.6368591317795218
+  },
+  "resnet": {
+   "subject_binary_cdr0_vs_gt0": 0.7533673469387755,
+   "subject_ovr": [
+    0.7533673469387756,
+    0.6017857142857144,
+    0.7990079365079366
+   ],
+   "subject_ovr_macro": 0.7180536659108089,
+   "slice_binary_cdr0_vs_gt0": 0.6903943058704964,
+   "slice_ovr": [
+    0.6903943758573389,
+    0.5627522260190084,
+    0.6954427678707514
+   ],
+   "slice_ovr_macro": 0.6495297899156997
+  },
+  "simplecnn": {
+   "subject_binary_cdr0_vs_gt0": 0.7018367346938776,
+   "subject_ovr": [
+    0.7018367346938775,
+    0.4779017857142857,
+    0.7236111111111112
+   ],
+   "subject_ovr_macro": 0.6344498771730914,
+   "slice_binary_cdr0_vs_gt0": 0.6819905657736345,
+   "slice_ovr": [
+    0.6819905657736345,
+    0.48722649360670195,
+    0.7126072353953012
+   ],
+   "slice_ovr_macro": 0.6272747649252125
+  },
+  "swin_dense": {
+   "subject_binary_cdr0_vs_gt0": 0.7573469387755102,
+   "subject_ovr": [
+    0.7573469387755102,
+    0.5681919642857144,
+    0.8168650793650795
+   ],
+   "subject_ovr_macro": 0.7141346608087681,
+   "slice_binary_cdr0_vs_gt0": 0.721596819797878,
+   "slice_ovr": [
+    0.721596819797878,
+    0.5560730973202037,
+    0.7648470670847215
+   ],
+   "slice_ovr_macro": 0.6808389947342678
+  },
+  "swin": {
+   "subject_binary_cdr0_vs_gt0": 0.736530612244898,
+   "subject_ovr": [
+    0.736530612244898,
+    0.5453125,
+    0.7916666666666666
+   ],
+   "subject_ovr_macro": 0.6911699263038549,
+   "slice_binary_cdr0_vs_gt0": 0.7032918311357466,
+   "slice_ovr": [
+    0.7032918311357464,
+    0.530332647462277,
+    0.7426179045006205
+   ],
+   "slice_ovr_macro": 0.6587474610328813
+  },
+  "swin_reg": {
+   "subject_binary_cdr0_vs_gt0": 0.7225510204081633,
+   "subject_ovr": [
+    0.7225510204081633,
+    0.553236607142857,
+    0.807936507936508
+   ],
+   "subject_ovr_macro": 0.694574711829176,
+   "slice_binary_cdr0_vs_gt0": 0.6934895439657345,
+   "slice_ovr": [
+    0.6934895439657345,
+    0.541633368239271,
+    0.7408773706098809
+   ],
+   "slice_ovr_macro": 0.6586667609382953
+  },
+  "vit": {
+   "subject_binary_cdr0_vs_gt0": 0.7094897959183674,
+   "subject_ovr": [
+    0.7094897959183675,
+    0.5217633928571428,
+    0.8111111111111111
+   ],
+   "subject_ovr_macro": 0.6807880999622071,
+   "slice_binary_cdr0_vs_gt0": 0.6689097449679461,
+   "slice_ovr": [
+    0.668909744967946,
+    0.5150980428179502,
+    0.7400399002765259
+   ],
+   "slice_ovr_macro": 0.6413492293541407
+  },
+  "vit_tiny_conv": {
+   "subject_binary_cdr0_vs_gt0": 0.7108163265306122,
+   "subject_ovr": [
+    0.7108163265306123,
+    0.5286830357142858,
+    0.770436507936508
+   ],
+   "subject_ovr_macro": 0.669978623393802,
+   "slice_binary_cdr0_vs_gt0": 0.686053022031858,
+   "slice_ovr": [
+    0.6860529520450156,
+    0.530141966122869,
+    0.7364047836784462
+   ],
+   "slice_ovr_macro": 0.6508665672821102
+  }
+ },
+ "groups": {
+  "hybrid_plus_six_pretrained": {
+   "subject_binary_cdr0_vs_gt0": [
+    0.7094897959183674,
+    0.7670408163265308
+   ],
+   "slice_binary_cdr0_vs_gt0": [
+    0.6689097449679461,
+    0.7033175862937768
+   ],
+   "subject_ovr_macro": [
+    0.6807880999622071,
+    0.7210407218442932
+   ],
+   "slice_ovr_macro": [
+    0.6368591317795218,
+    0.6587474610328813
+   ],
+   "subject_ovr_cdr05": [
+    0.5145089285714286,
+    0.6017857142857144
+   ],
+   "slice_ovr_cdr05": [
+    0.5150980428179502,
+    0.5627522260190084
+   ]
+  },
+  "all_eighteen": {
+   "subject_binary_cdr0_vs_gt0": [
+    0.641734693877551,
+    0.7670408163265308
+   ],
+   "slice_binary_cdr0_vs_gt0": [
+    0.6034616892024299,
+    0.721596819797878
+   ],
+   "subject_ovr_macro": [
+    0.6258535289115646,
+    0.7210407218442932
+   ],
+   "slice_ovr_macro": [
+    0.5950873680424006,
+    0.6808389947342678
+   ],
+   "subject_ovr_cdr05": [
+    0.4779017857142857,
+    0.6017857142857144
+   ],
+   "slice_ovr_cdr05": [
+    0.48722649360670195,
+    0.5627522260190084
+   ]
+  },
+  "ten_main": {
+   "subject_binary_cdr0_vs_gt0": [
+    0.641734693877551,
+    0.7670408163265308
+   ],
+   "slice_binary_cdr0_vs_gt0": [
+    0.6034616892024299,
+    0.7033175862937768
+   ],
+   "subject_ovr_macro": [
+    0.6258535289115646,
+    0.7210407218442932
+   ],
+   "slice_ovr_macro": [
+    0.5950873680424006,
+    0.661771456086626
+   ],
+   "subject_ovr_cdr05": [
+    0.4779017857142857,
+    0.6017857142857144
+   ],
+   "slice_ovr_cdr05": [
+    0.48722649360670195,
+    0.5627522260190084
+   ]
+  }
+ },
+ "age_and_covariates": {
+  "age_direct": 0.5320408163265307,
+  "female_direct": 0.42765306122448976,
+  "nwbv_direct_lower_is_dementia": 0.7112244897959183,
+  "etiv_direct": 0.5776020408163266,
+  "age_only_crossvalidated_multinomial_lr": 0.43489795918367347,
+  "age_sex_insample_logistic": 0.5898979591836735,
+  "age_sex_score_insample_logistic": {
+   "hybrid": 0.7606122448979593,
+   "vit": 0.7309183673469388,
+   "swin": 0.7543877551020408,
+   "maxvit": 0.7327551020408164,
+   "resnet": 0.7778571428571429,
+   "efficientnet": 0.7766326530612244,
+   "densenet": 0.7542857142857143,
+   "simplecnn": 0.7118367346938774,
+   "ghmoe": 0.6416326530612245,
+   "ghmoe_conv": 0.7372448979591836,
+   "swin_dense": 0.778265306122449,
+   "hybrid_nogate": 0.751734693877551,
+   "hybrid_dense": 0.765,
+   "hybrid_nofusion": 0.7683673469387755,
+   "hybrid_nomonitor": 0.7509183673469387,
+   "vit_tiny_conv": 0.7225510204081632,
+   "swin_reg": 0.743265306122449,
+   "hybrid_reg": 0.7735714285714285
+  }
+ },
+ "nested": {
+  "hybrid": {
+   "age_sex_heldout": 0.5273979591836735,
+   "age_sex_score_heldout": 0.7409183673469388,
+   "delta_heldout": 0.21352040816326534,
+   "spline_age_sex_heldout": 0.6023979591836734,
+   "spline_age_sex_score_heldout": 0.7568367346938776,
+   "score_alone": 0.7464285714285713
+  },
+  "resnet": {
+   "age_sex_heldout": 0.5273979591836735,
+   "age_sex_score_heldout": 0.7547959183673469,
+   "delta_heldout": 0.22739795918367345,
+   "spline_age_sex_heldout": 0.6023979591836734,
+   "spline_age_sex_score_heldout": 0.7659183673469387,
+   "score_alone": 0.7533673469387755
+  }
+ },
+ "community": {
+  "age_only_crossvalidated": {
+   "kag_all": 0.8439153439153438,
+   "kag_age60": 0.41053013798111837
+  },
+  "n_subjects": {
+   "kag_all": 347,
+   "kag_age60": 166
+  },
+  "age_direct_kag_all": 0.8444954980042699,
+  "age_direct_kag_age60": 0.513362381989833
+ },
+ "baselines": {
+  "morpho": {
+   "subject_binary": 0.6933673469387756,
+   "subject_ovr": [
+    0.6933673469387754,
+    0.5832589285714287,
+    0.7617063492063492
+   ]
+  },
+  "morpho_age": {
+   "subject_binary": 0.6701020408163265,
+   "subject_ovr": [
+    0.6701020408163265,
+    0.5494419642857142,
+    0.7375
+   ]
+  },
+  "voxel_lr": {
+   "subject_binary": 0.7344897959183674,
+   "subject_ovr": [
+    0.7344897959183674,
+    0.5537946428571427,
+    0.7867063492063493
+   ]
+  },
+  "voxel_svm": {
+   "subject_binary": 0.7348979591836734,
+   "subject_ovr": [
+    0.7348979591836734,
+    0.5655133928571429,
+    0.7926587301587302
+   ]
+  }
+ },
+ "definitions": {
+  "subject_binary_cdr0_vs_gt0": "subject level; score = 1 - mean over the 27 slices of P(CDR 0); CDR 0 vs CDR 0.5 or >= 1",
+  "subject_ovr": "subject level one-vs-rest; score = mean P(class) over the 27 slices",
+  "slice_*": "slice level, every slice scored separately (5 346 slices; slices of one subject are not independent)",
+  "age_direct": "age itself as the score, no model fitted (Mann-Whitney AUC)",
+  "age_only_crossvalidated_multinomial_lr": "out-of-fold multinomial logistic regression on age, same folds; can fall below 0.5 when age carries no signal",
+  "age_sex_insample_logistic": "logistic regression on age and sex, fitted and evaluated on the same 198 subjects (apparent)",
+  "nested": "nested evaluation: score generation and regression fitted inside the outer-training subjects; held-out AUC",
+  "community": "Kaggle redistribution of OASIS-1 with folder labels; 'kag_age60' = CDR-labelled subjects aged >= 60 present in that redistribution"
+ }
+}

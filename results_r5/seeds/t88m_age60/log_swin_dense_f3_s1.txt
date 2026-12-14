@@ -1,0 +1,22 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/swin_dense_f3_s1] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[t88m_age60/swin_dense_f3_s1] ep 01/30 loss=1.1157 val_acc=0.4614 val_F1=0.3481 38.4s
+[t88m_age60/swin_dense_f3_s1] ep 02/30 loss=0.9907 val_acc=0.4074 val_F1=0.3225 37.8s
+[t88m_age60/swin_dense_f3_s1] ep 03/30 loss=0.9477 val_acc=0.5031 val_F1=0.4474 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 04/30 loss=0.8756 val_acc=0.4707 val_F1=0.4440 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 05/30 loss=0.8171 val_acc=0.4907 val_F1=0.3933 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 06/30 loss=0.7704 val_acc=0.5216 val_F1=0.4260 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 07/30 loss=0.6865 val_acc=0.4367 val_F1=0.3960 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 08/30 loss=0.6191 val_acc=0.4738 val_F1=0.4292 37.8s
+[t88m_age60/swin_dense_f3_s1] ep 09/30 loss=0.5744 val_acc=0.5000 val_F1=0.4682 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 10/30 loss=0.5174 val_acc=0.5340 val_F1=0.4211 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 11/30 loss=0.4637 val_acc=0.5247 val_F1=0.4338 37.8s
+[t88m_age60/swin_dense_f3_s1] ep 12/30 loss=0.4405 val_acc=0.4630 val_F1=0.3556 38.1s
+[t88m_age60/swin_dense_f3_s1] ep 13/30 loss=0.4081 val_acc=0.5000 val_F1=0.4010 38.0s
+[t88m_age60/swin_dense_f3_s1] ep 14/30 loss=0.3713 val_acc=0.5077 val_F1=0.4246 38.1s
+[t88m_age60/swin_dense_f3_s1] ep 15/30 loss=0.3570 val_acc=0.5340 val_F1=0.4441 38.1s
+[t88m_age60/swin_dense_f3_s1] early stop at ep 15 (best ep 9, val F1 0.4682)
+[t88m_age60/swin_dense_f3_s1] TEST acc=0.5090 F1=0.4956 AUC=0.6998 | subject bal.acc=0.5581 F1=0.5207
+[t88m_age60/swin_dense_f3_s1] done

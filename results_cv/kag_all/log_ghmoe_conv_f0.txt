@@ -1,0 +1,23 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_all/ghmoe_conv_f0] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=5640/1008/1680 subjects={'train': {'CDR0': 180, 'CDR0.5': 40, 'CDR1+': 15}, 'val': {'CDR0': 32, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 54, 'CDR0.5': 11, 'CDR1+': 5}}
+[kag_all/ghmoe_conv_f0] ep 01/40 loss=1.1499 val_acc=0.4038 val_F1=0.2705 33.4s
+[kag_all/ghmoe_conv_f0] ep 02/40 loss=1.1185 val_acc=0.6607 val_F1=0.4537 33.4s
+[kag_all/ghmoe_conv_f0] ep 03/40 loss=1.0917 val_acc=0.3056 val_F1=0.2274 33.1s
+[kag_all/ghmoe_conv_f0] ep 04/40 loss=1.0659 val_acc=0.7272 val_F1=0.4068 32.8s
+[kag_all/ghmoe_conv_f0] ep 05/40 loss=1.0503 val_acc=0.4891 val_F1=0.3312 33.2s
+[kag_all/ghmoe_conv_f0] ep 06/40 loss=1.0331 val_acc=0.6458 val_F1=0.3861 33.0s
+[kag_all/ghmoe_conv_f0] ep 07/40 loss=1.0298 val_acc=0.6429 val_F1=0.4251 32.9s
+[kag_all/ghmoe_conv_f0] ep 08/40 loss=1.0244 val_acc=0.4593 val_F1=0.3397 33.1s
+[kag_all/ghmoe_conv_f0] ep 09/40 loss=1.0023 val_acc=0.6736 val_F1=0.4684 33.3s
+[kag_all/ghmoe_conv_f0] ep 10/40 loss=1.0040 val_acc=0.7788 val_F1=0.3833 33.0s
+[kag_all/ghmoe_conv_f0] ep 11/40 loss=0.9997 val_acc=0.4405 val_F1=0.3833 33.3s
+[kag_all/ghmoe_conv_f0] ep 12/40 loss=1.0153 val_acc=0.5883 val_F1=0.4203 32.8s
+[kag_all/ghmoe_conv_f0] ep 13/40 loss=1.0075 val_acc=0.5883 val_F1=0.4401 33.1s
+[kag_all/ghmoe_conv_f0] ep 14/40 loss=1.0361 val_acc=0.6071 val_F1=0.4353 33.0s
+[kag_all/ghmoe_conv_f0] ep 15/40 loss=1.0110 val_acc=0.6319 val_F1=0.4424 32.7s
+[kag_all/ghmoe_conv_f0] ep 16/40 loss=1.0205 val_acc=0.4127 val_F1=0.3400 33.1s
+[kag_all/ghmoe_conv_f0] ep 17/40 loss=1.0019 val_acc=0.5089 val_F1=0.4024 33.0s
+[kag_all/ghmoe_conv_f0] early stop at ep 17 (best ep 9, val F1 0.4684)
+[kag_all/ghmoe_conv_f0] TEST acc=0.7625 F1=0.5930 AUC=0.8774 | subject bal.acc=0.7324 F1=0.6695
+[kag_all/ghmoe_conv_f0] done

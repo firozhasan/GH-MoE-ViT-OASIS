@@ -1,0 +1,17 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/swin_dense_f2_lr3] recipe=transformer {'lr_head': 0.0009, 'lr_bb': 9e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/swin_dense_f2_lr3] ep 01/30 loss=1.1166 val_acc=0.3966 val_F1=0.3877 38.4s
+[t88m_age60/swin_dense_f2_lr3] ep 02/30 loss=1.0409 val_acc=0.4877 val_F1=0.5060 37.7s
+[t88m_age60/swin_dense_f2_lr3] ep 03/30 loss=0.9718 val_acc=0.3673 val_F1=0.3599 37.8s
+[t88m_age60/swin_dense_f2_lr3] ep 04/30 loss=0.9436 val_acc=0.5000 val_F1=0.4420 37.8s
+[t88m_age60/swin_dense_f2_lr3] ep 05/30 loss=0.9201 val_acc=0.4614 val_F1=0.4464 38.4s
+[t88m_age60/swin_dense_f2_lr3] ep 06/30 loss=0.9220 val_acc=0.4892 val_F1=0.5074 37.9s
+[t88m_age60/swin_dense_f2_lr3] ep 07/30 loss=0.8437 val_acc=0.4738 val_F1=0.4831 37.9s
+[t88m_age60/swin_dense_f2_lr3] ep 08/30 loss=0.7986 val_acc=0.4815 val_F1=0.4905 38.1s
+[t88m_age60/swin_dense_f2_lr3] ep 09/30 loss=0.7436 val_acc=0.4244 val_F1=0.4342 37.7s
+[t88m_age60/swin_dense_f2_lr3] ep 10/30 loss=0.6906 val_acc=0.4491 val_F1=0.4579 37.9s
+[t88m_age60/swin_dense_f2_lr3] ep 11/30 loss=0.6705 val_acc=0.4830 val_F1=0.4950 38.0s
+[t88m_age60/swin_dense_f2_lr3] ep 12/30 loss=0.6459 val_acc=0.4738 val_F1=0.4656 38.2s
+[t88m_age60/swin_dense_f2_lr3] early stop at ep 12 (best ep 6, val F1 0.5074)
+[t88m_age60/swin_dense_f2_lr3] validation-only run done (test subjects not evaluated)

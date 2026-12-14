@@ -1,0 +1,26 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+morpho 0 0.1
+morpho 1 1.0
+morpho 2 1.0
+morpho 3 1.0
+morpho 4 0.01
+morpho {'subject_f1_macro': 0.49000064880696753, 'subject_balanced_accuracy': 0.5448979591836735, 'subject_auc_cdr0_vs_rest': 0.6933673469387756, 'subject_auc_ovr': [0.6933673469387754, 0.5832589285714287, 0.7617063492063492], 'C_per_fold': [0.1, 1.0, 1.0, 1.0, 0.01]}
+morpho_age 0 0.01
+morpho_age 1 1.0
+morpho_age 2 0.01
+morpho_age 3 0.01
+morpho_age 4 0.001
+morpho_age {'subject_f1_macro': 0.46429304852375824, 'subject_balanced_accuracy': 0.49977324263038553, 'subject_auc_cdr0_vs_rest': 0.6701020408163265, 'subject_auc_ovr': [0.6701020408163265, 0.5494419642857142, 0.7375], 'C_per_fold': [0.01, 1.0, 0.01, 0.01, 0.001]}
+voxel_lr 0 0.001
+voxel_lr 1 1.0
+voxel_lr 2 0.001
+voxel_lr 3 0.001
+voxel_lr 4 0.001
+voxel_lr {'slice_f1_macro': 0.4475919454456765, 'subject_f1_macro': 0.4689124844866605, 'subject_balanced_accuracy': 0.49387755102040815, 'subject_auc_cdr0_vs_rest': 0.7344897959183674, 'subject_auc_ovr': [0.7344897959183674, 0.5537946428571427, 0.7867063492063493], 'C_per_fold': [0.001, 1.0, 0.001, 0.001, 0.001]}
+voxel_svm 0 0.01
+voxel_svm 1 0.1
+voxel_svm 2 0.001
+voxel_svm 3 0.01
+voxel_svm 4 0.001
+voxel_svm {'slice_f1_macro': 0.43746772999903233, 'subject_f1_macro': 0.46175428507454636, 'subject_balanced_accuracy': 0.47392290249433106, 'subject_auc_cdr0_vs_rest': 0.7348979591836734, 'subject_auc_ovr': [0.7348979591836734, 0.5655133928571429, 0.7926587301587302], 'C_per_fold': [0.01, 0.1, 0.001, 0.01, 0.001]}

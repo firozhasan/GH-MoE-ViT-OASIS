@@ -1,0 +1,20 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_resnet_s0] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1}  slices train/val/test=4444/900/1144  subjects={'train': 241, 'val': 52, 'test': 53}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_subject.py:184: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[oasis_resnet_s0] ep 01/30  loss=1.3453  val_acc=0.2300  val_F1=0.3018  36.5s
+[oasis_resnet_s0] ep 02/30  loss=0.9103  val_acc=0.4100  val_F1=0.3966  35.8s
+[oasis_resnet_s0] ep 03/30  loss=0.7135  val_acc=0.4711  val_F1=0.4615  36.0s
+[oasis_resnet_s0] ep 04/30  loss=0.6289  val_acc=0.4144  val_F1=0.3860  35.8s
+[oasis_resnet_s0] ep 05/30  loss=0.5602  val_acc=0.5222  val_F1=0.5195  35.8s
+[oasis_resnet_s0] ep 06/30  loss=0.5086  val_acc=0.4622  val_F1=0.3988  35.9s
+[oasis_resnet_s0] ep 07/30  loss=0.4713  val_acc=0.5033  val_F1=0.4572  35.9s
+[oasis_resnet_s0] ep 08/30  loss=0.4527  val_acc=0.4556  val_F1=0.3981  35.9s
+[oasis_resnet_s0] ep 09/30  loss=0.4275  val_acc=0.4722  val_F1=0.4203  35.9s
+[oasis_resnet_s0] ep 10/30  loss=0.4101  val_acc=0.4933  val_F1=0.4314  35.9s
+[oasis_resnet_s0] ep 11/30  loss=0.4061  val_acc=0.4944  val_F1=0.4411  35.9s
+[oasis_resnet_s0] early stop at ep 11 (best ep 5, val F1 0.5195)
+[oasis_resnet_s0] TEST acc=0.4379 F1=0.3839 AUC=0.6383 | subject acc=0.7736 F1=0.4625 | 3-class F1=0.6408
+[oasis_resnet_s0] done

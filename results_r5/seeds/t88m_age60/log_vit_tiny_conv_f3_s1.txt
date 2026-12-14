@@ -1,0 +1,18 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/vit_tiny_conv_f3_s1] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/vit_tiny_conv_f3_s1] ep 01/40 loss=1.1108 val_acc=0.2994 val_F1=0.2743 16.0s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 02/40 loss=1.1003 val_acc=0.5000 val_F1=0.2222 15.6s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 03/40 loss=1.0708 val_acc=0.3241 val_F1=0.3179 15.1s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 04/40 loss=1.0652 val_acc=0.5355 val_F1=0.4526 15.3s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 05/40 loss=1.0433 val_acc=0.4985 val_F1=0.4225 15.3s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 06/40 loss=1.0140 val_acc=0.2330 val_F1=0.2030 15.4s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 07/40 loss=1.0216 val_acc=0.5123 val_F1=0.4117 15.2s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 08/40 loss=1.0136 val_acc=0.5154 val_F1=0.4250 15.3s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 09/40 loss=1.0099 val_acc=0.5077 val_F1=0.4302 15.3s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 10/40 loss=1.0205 val_acc=0.4923 val_F1=0.4062 15.2s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 11/40 loss=1.0039 val_acc=0.3920 val_F1=0.3950 15.0s
+[t88m_age60/vit_tiny_conv_f3_s1] ep 12/40 loss=0.9974 val_acc=0.2068 val_F1=0.1666 15.4s
+[t88m_age60/vit_tiny_conv_f3_s1] early stop at ep 12 (best ep 4, val F1 0.4526)
+[t88m_age60/vit_tiny_conv_f3_s1] TEST acc=0.4587 F1=0.3768 AUC=0.6561 | subject bal.acc=0.3947 F1=0.3068
+[t88m_age60/vit_tiny_conv_f3_s1] done

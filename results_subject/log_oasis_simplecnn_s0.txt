@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_simplecnn_s0] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2}  slices train/val/test=4444/900/1144  subjects={'train': 241, 'val': 52, 'test': 53}
+[oasis_simplecnn_s0] ep 01/40  loss=1.1621  val_acc=0.5367  val_F1=0.5389  22.3s
+[oasis_simplecnn_s0] ep 02/40  loss=0.8994  val_acc=0.4411  val_F1=0.3491  21.6s
+[oasis_simplecnn_s0] ep 03/40  loss=0.8357  val_acc=0.4856  val_F1=0.4023  21.6s
+[oasis_simplecnn_s0] ep 04/40  loss=0.7770  val_acc=0.4578  val_F1=0.3644  21.6s
+[oasis_simplecnn_s0] ep 05/40  loss=0.7341  val_acc=0.3189  val_F1=0.2111  21.7s
+[oasis_simplecnn_s0] ep 06/40  loss=0.7234  val_acc=0.4689  val_F1=0.3740  21.6s
+[oasis_simplecnn_s0] ep 07/40  loss=0.7010  val_acc=0.5556  val_F1=0.5417  21.5s
+[oasis_simplecnn_s0] ep 08/40  loss=0.6735  val_acc=0.3333  val_F1=0.1742  21.7s
+[oasis_simplecnn_s0] ep 09/40  loss=0.6589  val_acc=0.4122  val_F1=0.3149  21.6s
+[oasis_simplecnn_s0] ep 10/40  loss=0.6458  val_acc=0.4656  val_F1=0.3652  21.6s
+[oasis_simplecnn_s0] ep 11/40  loss=0.6202  val_acc=0.5178  val_F1=0.4632  21.6s
+[oasis_simplecnn_s0] ep 12/40  loss=0.6062  val_acc=0.4622  val_F1=0.4082  21.6s
+[oasis_simplecnn_s0] ep 13/40  loss=0.5912  val_acc=0.4856  val_F1=0.3962  21.7s
+[oasis_simplecnn_s0] ep 14/40  loss=0.5894  val_acc=0.5822  val_F1=0.5380  21.6s
+[oasis_simplecnn_s0] ep 15/40  loss=0.5738  val_acc=0.3311  val_F1=0.1658  21.7s
+[oasis_simplecnn_s0] early stop at ep 15 (best ep 7, val F1 0.5417)
+[oasis_simplecnn_s0] TEST acc=0.4720 F1=0.3826 AUC=0.6787 | subject acc=0.6792 F1=0.3473 | 3-class F1=0.5569
+[oasis_simplecnn_s0] done

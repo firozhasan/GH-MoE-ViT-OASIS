@@ -1,0 +1,15 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_age60/hybrid_leak-isolated_f0_s1] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=2688/480/408 subjects={'train': {'CDR0': 58, 'CDR0.5': 39, 'CDR1+': 15}, 'val': {'CDR0': 10, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 17, 'CDR0.5': 12, 'CDR1+': 5}}
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 01/30 loss=1.1644 val_acc=0.3542 val_F1=0.3540 31.5s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 02/30 loss=0.9926 val_acc=0.4104 val_F1=0.3335 31.4s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 03/30 loss=0.7449 val_acc=0.5188 val_F1=0.5052 31.4s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 04/30 loss=0.5930 val_acc=0.5542 val_F1=0.4089 31.4s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 05/30 loss=0.5458 val_acc=0.5042 val_F1=0.4625 31.5s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 06/30 loss=0.4641 val_acc=0.4667 val_F1=0.3276 31.4s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 07/30 loss=0.4229 val_acc=0.4667 val_F1=0.3110 31.4s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 08/30 loss=0.4210 val_acc=0.4750 val_F1=0.4202 31.4s
+[kag_age60/hybrid_leak-isolated_f0_s1] ep 09/30 loss=0.3702 val_acc=0.4500 val_F1=0.3011 31.5s
+[kag_age60/hybrid_leak-isolated_f0_s1] early stop at ep 9 (best ep 3, val F1 0.5052)
+[kag_age60/hybrid_leak-isolated_f0_s1] TEST acc=0.4828 F1=0.4219 AUC=0.6143 | subject bal.acc=0.4131 F1=0.4101
+[kag_age60/hybrid_leak-isolated_f0_s1] done

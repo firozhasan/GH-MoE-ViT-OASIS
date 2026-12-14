@@ -1,0 +1,18 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/ghmoe_f2] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/ghmoe_f2] ep 01/40 loss=1.1277 val_acc=0.2269 val_F1=0.1715 21.1s
+[t88m_age60/ghmoe_f2] ep 02/40 loss=1.1269 val_acc=0.3071 val_F1=0.2456 20.7s
+[t88m_age60/ghmoe_f2] ep 03/40 loss=1.1268 val_acc=0.3426 val_F1=0.2948 20.8s
+[t88m_age60/ghmoe_f2] ep 04/40 loss=1.1280 val_acc=0.3997 val_F1=0.3211 20.7s
+[t88m_age60/ghmoe_f2] ep 05/40 loss=1.1236 val_acc=0.1713 val_F1=0.1020 20.7s
+[t88m_age60/ghmoe_f2] ep 06/40 loss=1.1394 val_acc=0.2701 val_F1=0.2157 20.9s
+[t88m_age60/ghmoe_f2] ep 07/40 loss=1.1291 val_acc=0.2068 val_F1=0.1494 20.7s
+[t88m_age60/ghmoe_f2] ep 08/40 loss=1.1346 val_acc=0.4275 val_F1=0.3133 20.7s
+[t88m_age60/ghmoe_f2] ep 09/40 loss=1.1295 val_acc=0.3596 val_F1=0.2730 21.0s
+[t88m_age60/ghmoe_f2] ep 10/40 loss=1.1265 val_acc=0.3179 val_F1=0.2455 20.9s
+[t88m_age60/ghmoe_f2] ep 11/40 loss=1.1338 val_acc=0.4784 val_F1=0.2440 20.6s
+[t88m_age60/ghmoe_f2] ep 12/40 loss=1.1346 val_acc=0.5000 val_F1=0.2281 20.9s
+[t88m_age60/ghmoe_f2] early stop at ep 12 (best ep 4, val F1 0.3211)
+[t88m_age60/ghmoe_f2] TEST acc=0.4898 F1=0.4036 AUC=0.5862 | subject bal.acc=0.4262 F1=0.3892
+[t88m_age60/ghmoe_f2] done

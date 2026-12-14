@@ -1,0 +1,218 @@
+{
+ "6": {
+  "doi": "10.1162/jocn.2007.19.9.1498",
+  "title": "Open Access Series of Imaging Studies (OASIS): Cross-sectional MRI Data in Young, Middle Aged, Nondemented, and Demented Older Adults",
+  "venue": "Journal of Cognitive Neuroscience",
+  "year": 2007,
+  "vol": "19",
+  "page": "1498-1507",
+  "authors": "D. Marcus, T. Wang, J. Parker, J. Csernansky et al."
+ },
+ "4": {
+  "doi": "10.63090/ejair/3139.7336.0004",
+  "title": "Mixture-of-Experts: Efficient Scaling to Trillion-Parameter Models",
+  "venue": "Eduschool Journal of Artificial Intelligence Research (EJAIR)",
+  "year": 2026,
+  "vol": "1",
+  "page": "30",
+  "authors": "B. P B"
+ },
+ "9": {
+  "doi": "10.22541/au.170666177.72403547/v1",
+  "title": "Multiple butterflies recognition based on deep residual learning and image analyze",
+  "venue": "",
+  "year": 2024,
+  "vol": null,
+  "page": null,
+  "authors": "T. Xi, J. Wang, Y. Han, C. Lin et al."
+ },
+ "11": {
+  "doi": "10.5220/0013510200004619",
+  "title": "Renal CT Image Classification Based on Densely Connected Convolutional Networks",
+  "venue": "Proceedings of the 2nd International Conference on Data Analysis and Machine Learning",
+  "year": 2024,
+  "vol": null,
+  "page": "115-119",
+  "authors": "G. Qian"
+ },
+ "12": {
+  "doi": "10.1016/j.media.2020.101694",
+  "title": "Convolutional neural networks for classification of Alzheimer's disease: Overview and reproducible evaluation",
+  "venue": "Medical Image Analysis",
+  "year": 2020,
+  "vol": "63",
+  "page": "101694",
+  "authors": "J. Wen, E. Thibeau-Sutre, M. Diaz-Melo, J. Samper-González et al."
+ },
+ "13": {
+  "doi": "10.1038/s41598-021-01681-w",
+  "title": "Effect of data leakage in brain MRI classification using 2D convolutional neural networks",
+  "venue": "Scientific Reports",
+  "year": 2021,
+  "vol": "11",
+  "page": "22544",
+  "authors": "E. Yagis, S. Atnafu, A. García Seco de Herrera, C. Marzi et al."
+ },
+ "17": {
+  "doi": "10.1201/9780429246593",
+  "title": "An Introduction to the Bootstrap",
+  "venue": "",
+  "year": 1994,
+  "vol": null,
+  "page": null,
+  "authors": "B. Efron, R. Tibshirani"
+ },
+ "18": {
+  "doi": "10.1038/nrneurol.2009.215",
+  "title": "The clinical use of structural MRI in Alzheimer disease",
+  "venue": "Nature Reviews Neurology",
+  "year": 2010,
+  "vol": "6",
+  "page": "67-77",
+  "authors": "G. Frisoni, N. Fox, C. Jack, P. Scheltens et al."
+ },
+ "19": {
+  "doi": "10.1016/j.nicl.2018.101645",
+  "title": "Automated classification of Alzheimer's disease and mild cognitive impairment using a single MRI and deep neural networks",
+  "venue": "NeuroImage: Clinical",
+  "year": 2019,
+  "vol": "21",
+  "page": "101645",
+  "authors": "S. Basaia, F. Agosta, L. Wagner, E. Canu et al."
+ },
+ "20": {
+  "doi": "10.1016/j.neuroimage.2019.116459",
+  "title": "A multi-model deep convolutional neural network for automatic hippocampus segmentation and classification in Alzheimer’s disease",
+  "venue": "NeuroImage",
+  "year": 2020,
+  "vol": "208",
+  "page": "116459",
+  "authors": "M. Liu, F. Li, H. Yan, K. Wang et al."
+ },
+ "21": {
+  "doi": "10.1038/s41598-020-79243-9",
+  "title": "Identification of Alzheimer's disease using a convolutional neural network model based on T1-weighted magnetic resonance imaging",
+  "venue": "Scientific Reports",
+  "year": 2020,
+  "vol": "10",
+  "page": "22252",
+  "authors": "J. Bae, S. Lee, W. Jung, S. Park et al."
+ },
+ "22": {
+  "doi": "10.1109/isbi52829.2022.9761421",
+  "title": "Addformer: Alzheimer’s Disease Detection from Structural Mri Using Fusion Transformer",
+  "venue": "2022 IEEE 19th International Symposium on Biomedical Imaging (ISBI)",
+  "year": 2022,
+  "vol": null,
+  "page": "1-5",
+  "authors": "R. Kushol, A. Masoumzadeh, D. Huo, S. Kalra et al."
+ },
+ "23": {
+  "doi": "10.3389/fnagi.2023.1102869",
+  "title": "Vision transformers for the prediction of mild cognitive impairment to Alzheimer’s disease progression using mid-sagittal sMRI",
+  "venue": "Frontiers in Aging Neuroscience",
+  "year": 2023,
+  "vol": "15",
+  "page": "1102869",
+  "authors": "G. Hoang, U. Kim, J. Kim"
+ },
+ "24": {
+  "doi": "10.1016/j.compbiomed.2024.108116",
+  "title": "Diagnosis of Alzheimer's disease via optimized lightweight convolution-attention and structural MRI",
+  "venue": "Computers in Biology and Medicine",
+  "year": 2024,
+  "vol": "171",
+  "page": "108116",
+  "authors": "U. Khatri, G. Kwon"
+ },
+ "25": {
+  "doi": "10.1016/j.compbiomed.2025.111065",
+  "title": "Regional attention-enhanced vision transformer for accurate Alzheimer's disease classification using sMRI data",
+  "venue": "Computers in Biology and Medicine",
+  "year": 2025,
+  "vol": "197",
+  "page": "111065",
+  "authors": "A. jomeiri, A. Habibizad Navin, M. Shamsi"
+ },
+ "26": {
+  "doi": "10.1212/wnl.43.11.2412-a",
+  "title": "The Clinical Dementia Rating (CDR)",
+  "venue": "Neurology",
+  "year": 1993,
+  "vol": "43",
+  "page": "2412",
+  "authors": "J. Morris"
+ },
+ "27": {
+  "doi": "10.1002/alz.046763",
+  "title": "Comparison of deep learning methods for brain age prediction",
+  "venue": "Alzheimer's &amp; Dementia",
+  "year": 2020,
+  "vol": "16",
+  "page": "e046763",
+  "authors": "P. Lam, A. Zhu, L. Salminen, S. Thomopoulos et al."
+ },
+ "28": {
+  "doi": "10.1101/2025.04.16.25325953",
+  "title": "Aging as an active player in Alzheimer’s Disease Classification: Insights from feature selection in BrainAge Models",
+  "venue": "",
+  "year": 2025,
+  "vol": null,
+  "page": null,
+  "authors": "J. Garcia Condado, I. Verdugo Recuero, I. Tellaetxe Elorriaga, C. Birkhenbil et al."
+ },
+ "30": {
+  "doi": "10.3389/fninf.2021.689675",
+  "title": "Clinica: An Open-Source Software Platform for Reproducible Clinical Neuroscience Studies",
+  "venue": "Frontiers in Neuroinformatics",
+  "year": 2021,
+  "vol": "15",
+  "page": "689675",
+  "authors": "A. Routier, N. Burgos, M. Díaz, M. Bacci et al."
+ },
+ "31": {
+  "doi": "10.1117/12.3006039",
+  "title": "Recent advances in the open-source ClinicaDL software for reproducible neuroimaging with deep learning",
+  "venue": "Medical Imaging 2024: Image Processing",
+  "year": 2024,
+  "vol": null,
+  "page": "69",
+  "authors": "R. Hassanaly, C. Brianceau, M. Diaz, S. Loizillon et al."
+ },
+ "34": {
+  "doi": "10.1007/978-3-031-72390-2_58",
+  "title": "M4oE: A Foundation Model for Medical Multimodal Image Segmentation with Mixture of Experts",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2024,
+  "vol": null,
+  "page": "621-631",
+  "authors": "Y. Jiang, Y. Shen"
+ },
+ "35": {
+  "doi": "10.18653/v1/2024.findings-emnlp.221",
+  "title": "Med-MoE: Mixture of Domain-Specific Experts for Lightweight Medical Vision-Language Models",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+  "year": 2024,
+  "vol": null,
+  "page": "3843-3860",
+  "authors": "S. Jiang, T. Zheng, Y. Zhang, Y. Jin et al."
+ },
+ "2": {
+  "doi": "10.1109/iccv48922.2021.00986",
+  "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+  "venue": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "year": 2021,
+  "vol": null,
+  "page": "9992-10002",
+  "authors": "Z. Liu, Y. Lin, Y. Cao, H. Hu et al."
+ },
+ "7": {
+  "doi": "10.1109/iccv.2017.74",
+  "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+  "venue": "2017 IEEE International Conference on Computer Vision (ICCV)",
+  "year": 2017,
+  "vol": null,
+  "page": "618-626",
+  "authors": "R. Selvaraju, M. Cogswell, A. Das, R. Vedantam et al."
+ }
+}

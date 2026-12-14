@@ -1,0 +1,18 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_age60/resnet_f4] recipe=cnn {'lr_head': 0.001, 'lr_bb': 0.0001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=2712/480/792 subjects={'train': {'CDR0': 58, 'CDR0.5': 40, 'CDR1+': 15}, 'val': {'CDR0': 10, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 17, 'CDR0.5': 11, 'CDR1+': 5}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\FH\others\GH-MoE-ViT\src\train_cv.py:85: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sch.step()
+[kag_age60/resnet_f4] ep 01/30 loss=1.1125 val_acc=0.3771 val_F1=0.3525 20.0s
+[kag_age60/resnet_f4] ep 02/30 loss=1.0590 val_acc=0.2896 val_F1=0.2890 19.4s
+[kag_age60/resnet_f4] ep 03/30 loss=0.9336 val_acc=0.4313 val_F1=0.3899 19.5s
+[kag_age60/resnet_f4] ep 04/30 loss=0.8372 val_acc=0.3833 val_F1=0.3616 19.6s
+[kag_age60/resnet_f4] ep 05/30 loss=0.7808 val_acc=0.4146 val_F1=0.3747 19.7s
+[kag_age60/resnet_f4] ep 06/30 loss=0.6936 val_acc=0.4271 val_F1=0.3536 19.5s
+[kag_age60/resnet_f4] ep 07/30 loss=0.6500 val_acc=0.4250 val_F1=0.2982 19.6s
+[kag_age60/resnet_f4] ep 08/30 loss=0.6005 val_acc=0.4396 val_F1=0.3155 19.5s
+[kag_age60/resnet_f4] ep 09/30 loss=0.5394 val_acc=0.4146 val_F1=0.3018 19.4s
+[kag_age60/resnet_f4] early stop at ep 9 (best ep 3, val F1 0.3899)
+[kag_age60/resnet_f4] TEST acc=0.4116 F1=0.3882 AUC=0.6063 | subject bal.acc=0.4481 F1=0.4078
+[kag_age60/resnet_f4] done

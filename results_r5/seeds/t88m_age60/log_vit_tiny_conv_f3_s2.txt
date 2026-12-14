@@ -1,0 +1,19 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/vit_tiny_conv_f3_s2] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/vit_tiny_conv_f3_s2] ep 01/40 loss=1.1189 val_acc=0.4630 val_F1=0.2680 16.1s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 02/40 loss=1.0805 val_acc=0.1698 val_F1=0.1016 15.5s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 03/40 loss=1.0462 val_acc=0.5046 val_F1=0.2467 15.5s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 04/40 loss=1.0268 val_acc=0.2114 val_F1=0.1615 15.6s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 05/40 loss=1.0263 val_acc=0.5201 val_F1=0.5184 15.6s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 06/40 loss=1.0147 val_acc=0.3457 val_F1=0.3155 15.6s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 07/40 loss=0.9991 val_acc=0.2114 val_F1=0.1732 15.6s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 08/40 loss=1.0185 val_acc=0.4784 val_F1=0.4762 15.5s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 09/40 loss=1.0127 val_acc=0.5231 val_F1=0.4855 15.6s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 10/40 loss=1.0010 val_acc=0.4429 val_F1=0.4500 15.4s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 11/40 loss=1.0098 val_acc=0.4460 val_F1=0.4317 15.9s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 12/40 loss=0.9974 val_acc=0.5247 val_F1=0.4780 15.9s
+[t88m_age60/vit_tiny_conv_f3_s2] ep 13/40 loss=0.9971 val_acc=0.5293 val_F1=0.4517 16.0s
+[t88m_age60/vit_tiny_conv_f3_s2] early stop at ep 13 (best ep 5, val F1 0.5184)
+[t88m_age60/vit_tiny_conv_f3_s2] TEST acc=0.4976 F1=0.4715 AUC=0.6624 | subject bal.acc=0.4708 F1=0.4656
+[t88m_age60/vit_tiny_conv_f3_s2] done

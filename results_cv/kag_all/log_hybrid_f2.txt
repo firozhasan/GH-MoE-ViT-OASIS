@@ -1,0 +1,14 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[kag_all/hybrid_f2] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1} slices train/val/test=5664/1008/1656 subjects={'train': {'CDR0': 181, 'CDR0.5': 39, 'CDR1+': 16}, 'val': {'CDR0': 32, 'CDR0.5': 7, 'CDR1+': 3}, 'test': {'CDR0': 53, 'CDR0.5': 12, 'CDR1+': 4}}
+[kag_all/hybrid_f2] ep 01/30 loss=1.1418 val_acc=0.7331 val_F1=0.4881 88.3s
+[kag_all/hybrid_f2] ep 02/30 loss=0.9191 val_acc=0.6815 val_F1=0.5492 62.5s
+[kag_all/hybrid_f2] ep 03/30 loss=0.7736 val_acc=0.7252 val_F1=0.4989 62.6s
+[kag_all/hybrid_f2] ep 04/30 loss=0.7419 val_acc=0.7679 val_F1=0.4960 62.9s
+[kag_all/hybrid_f2] ep 05/30 loss=0.6304 val_acc=0.7530 val_F1=0.5462 62.6s
+[kag_all/hybrid_f2] ep 06/30 loss=0.5879 val_acc=0.7609 val_F1=0.4664 62.5s
+[kag_all/hybrid_f2] ep 07/30 loss=0.5336 val_acc=0.7341 val_F1=0.4609 62.9s
+[kag_all/hybrid_f2] ep 08/30 loss=0.5202 val_acc=0.7589 val_F1=0.5068 62.7s
+[kag_all/hybrid_f2] early stop at ep 8 (best ep 2, val F1 0.5492)
+[kag_all/hybrid_f2] TEST acc=0.7132 F1=0.4889 AUC=0.7942 | subject bal.acc=0.5508 F1=0.4584
+[kag_all/hybrid_f2] done

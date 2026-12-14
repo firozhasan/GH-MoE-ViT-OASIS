@@ -1,0 +1,20 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/ghmoe_conv_f3_s2] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3645/648/1053 subjects={'train': {'CDR0': 67, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 19, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/ghmoe_conv_f3_s2] ep 01/40 loss=1.1218 val_acc=0.3688 val_F1=0.2739 22.0s
+[t88m_age60/ghmoe_conv_f3_s2] ep 02/40 loss=1.1023 val_acc=0.1667 val_F1=0.0952 21.2s
+[t88m_age60/ghmoe_conv_f3_s2] ep 03/40 loss=1.0698 val_acc=0.2855 val_F1=0.2441 21.5s
+[t88m_age60/ghmoe_conv_f3_s2] ep 04/40 loss=1.0640 val_acc=0.2315 val_F1=0.2007 21.6s
+[t88m_age60/ghmoe_conv_f3_s2] ep 05/40 loss=1.0458 val_acc=0.5108 val_F1=0.4512 21.6s
+[t88m_age60/ghmoe_conv_f3_s2] ep 06/40 loss=1.0289 val_acc=0.5370 val_F1=0.5258 21.7s
+[t88m_age60/ghmoe_conv_f3_s2] ep 07/40 loss=1.0175 val_acc=0.2207 val_F1=0.1859 21.6s
+[t88m_age60/ghmoe_conv_f3_s2] ep 08/40 loss=1.0242 val_acc=0.5231 val_F1=0.4710 21.5s
+[t88m_age60/ghmoe_conv_f3_s2] ep 09/40 loss=1.0251 val_acc=0.5216 val_F1=0.4577 21.6s
+[t88m_age60/ghmoe_conv_f3_s2] ep 10/40 loss=1.0361 val_acc=0.2407 val_F1=0.2085 21.6s
+[t88m_age60/ghmoe_conv_f3_s2] ep 11/40 loss=1.0152 val_acc=0.5201 val_F1=0.4955 21.7s
+[t88m_age60/ghmoe_conv_f3_s2] ep 12/40 loss=1.0286 val_acc=0.4907 val_F1=0.3985 21.5s
+[t88m_age60/ghmoe_conv_f3_s2] ep 13/40 loss=1.0434 val_acc=0.3580 val_F1=0.3029 21.6s
+[t88m_age60/ghmoe_conv_f3_s2] ep 14/40 loss=1.0139 val_acc=0.4028 val_F1=0.3782 21.3s
+[t88m_age60/ghmoe_conv_f3_s2] early stop at ep 14 (best ep 6, val F1 0.5258)
+[t88m_age60/ghmoe_conv_f3_s2] TEST acc=0.4853 F1=0.4630 AUC=0.6793 | subject bal.acc=0.5643 F1=0.5237
+[t88m_age60/ghmoe_conv_f3_s2] done

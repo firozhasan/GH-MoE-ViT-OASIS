@@ -1,0 +1,16 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_swin_s1] recipe=transformer {'lr_head': 0.0003, 'lr_bb': 3e-05, 'wd': 0.05, 'max_epochs': 30, 'patience': 6, 'warmup': 1}  slices train/val/test=4444/900/1144  subjects={'train': 241, 'val': 52, 'test': 53}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[oasis_swin_s1] ep 01/30  loss=1.2112  val_acc=0.5889  val_F1=0.5856  45.4s
+[oasis_swin_s1] ep 02/30  loss=0.7604  val_acc=0.5811  val_F1=0.5752  45.0s
+[oasis_swin_s1] ep 03/30  loss=0.6334  val_acc=0.6278  val_F1=0.6345  45.0s
+[oasis_swin_s1] ep 04/30  loss=0.5433  val_acc=0.6100  val_F1=0.6024  45.0s
+[oasis_swin_s1] ep 05/30  loss=0.4822  val_acc=0.4922  val_F1=0.4683  45.0s
+[oasis_swin_s1] ep 06/30  loss=0.4576  val_acc=0.5200  val_F1=0.4803  44.9s
+[oasis_swin_s1] ep 07/30  loss=0.4355  val_acc=0.4089  val_F1=0.3339  44.9s
+[oasis_swin_s1] ep 08/30  loss=0.4103  val_acc=0.5033  val_F1=0.4746  44.9s
+[oasis_swin_s1] ep 09/30  loss=0.3871  val_acc=0.5422  val_F1=0.5166  44.9s
+[oasis_swin_s1] early stop at ep 9 (best ep 3, val F1 0.6345)
+[oasis_swin_s1] TEST acc=0.5568 F1=0.4711 AUC=0.7562 | subject acc=0.7170 F1=0.4433 | 3-class F1=0.6887
+[oasis_swin_s1] done

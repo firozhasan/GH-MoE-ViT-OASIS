@@ -1,0 +1,46 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[oasis_ghmoe_conv_s0] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2}  slices train/val/test=4542/973/973  subjects={'train': 344, 'val': 260, 'test': 267}
+[oasis_ghmoe_conv_s0] ep 01/40  loss=1.3945  val_acc=0.2960  val_F1=0.2702  28.6s
+[oasis_ghmoe_conv_s0] ep 02/40  loss=1.2688  val_acc=0.3679  val_F1=0.3636  28.1s
+[oasis_ghmoe_conv_s0] ep 03/40  loss=1.2433  val_acc=0.1316  val_F1=0.1171  28.4s
+[oasis_ghmoe_conv_s0] ep 04/40  loss=1.2312  val_acc=0.4625  val_F1=0.3786  28.4s
+[oasis_ghmoe_conv_s0] ep 05/40  loss=1.2294  val_acc=0.3967  val_F1=0.3952  28.1s
+[oasis_ghmoe_conv_s0] ep 06/40  loss=1.1758  val_acc=0.5005  val_F1=0.4402  28.0s
+[oasis_ghmoe_conv_s0] ep 07/40  loss=1.1521  val_acc=0.5478  val_F1=0.4702  28.3s
+[oasis_ghmoe_conv_s0] ep 08/40  loss=1.1423  val_acc=0.5683  val_F1=0.5421  28.2s
+[oasis_ghmoe_conv_s0] ep 09/40  loss=1.0704  val_acc=0.3155  val_F1=0.1313  28.2s
+[oasis_ghmoe_conv_s0] ep 10/40  loss=1.0215  val_acc=0.3104  val_F1=0.1231  28.3s
+[oasis_ghmoe_conv_s0] ep 11/40  loss=0.9516  val_acc=0.6125  val_F1=0.6201  28.6s
+[oasis_ghmoe_conv_s0] ep 12/40  loss=0.9691  val_acc=0.5817  val_F1=0.5910  28.0s
+[oasis_ghmoe_conv_s0] ep 13/40  loss=0.8696  val_acc=0.5653  val_F1=0.5728  28.1s
+[oasis_ghmoe_conv_s0] ep 14/40  loss=0.8608  val_acc=0.3905  val_F1=0.2853  28.0s
+[oasis_ghmoe_conv_s0] ep 15/40  loss=0.8319  val_acc=0.4974  val_F1=0.3648  28.0s
+[oasis_ghmoe_conv_s0] ep 16/40  loss=0.8205  val_acc=0.5899  val_F1=0.6219  28.3s
+[oasis_ghmoe_conv_s0] ep 17/40  loss=0.8271  val_acc=0.4049  val_F1=0.3101  27.9s
+[oasis_ghmoe_conv_s0] ep 18/40  loss=0.8178  val_acc=0.6341  val_F1=0.6558  28.4s
+[oasis_ghmoe_conv_s0] ep 19/40  loss=0.7712  val_acc=0.7246  val_F1=0.7515  28.2s
+[oasis_ghmoe_conv_s0] ep 20/40  loss=0.7578  val_acc=0.4111  val_F1=0.3295  28.2s
+[oasis_ghmoe_conv_s0] ep 21/40  loss=0.7482  val_acc=0.7544  val_F1=0.7852  28.2s
+[oasis_ghmoe_conv_s0] ep 22/40  loss=0.7100  val_acc=0.7256  val_F1=0.7631  28.8s
+[oasis_ghmoe_conv_s0] ep 23/40  loss=0.7053  val_acc=0.7801  val_F1=0.8113  28.4s
+[oasis_ghmoe_conv_s0] ep 24/40  loss=0.6884  val_acc=0.7616  val_F1=0.7948  27.8s
+[oasis_ghmoe_conv_s0] ep 25/40  loss=0.6715  val_acc=0.7544  val_F1=0.7913  28.2s
+[oasis_ghmoe_conv_s0] ep 26/40  loss=0.6586  val_acc=0.7420  val_F1=0.7717  28.3s
+[oasis_ghmoe_conv_s0] ep 27/40  loss=0.6450  val_acc=0.7914  val_F1=0.8185  28.0s
+[oasis_ghmoe_conv_s0] ep 28/40  loss=0.6221  val_acc=0.6403  val_F1=0.6244  28.0s
+[oasis_ghmoe_conv_s0] ep 29/40  loss=0.6233  val_acc=0.7554  val_F1=0.7534  28.0s
+[oasis_ghmoe_conv_s0] ep 30/40  loss=0.5984  val_acc=0.7698  val_F1=0.7852  28.7s
+[oasis_ghmoe_conv_s0] ep 31/40  loss=0.5924  val_acc=0.7688  val_F1=0.7861  29.2s
+[oasis_ghmoe_conv_s0] ep 32/40  loss=0.5780  val_acc=0.8099  val_F1=0.8336  29.1s
+[oasis_ghmoe_conv_s0] ep 33/40  loss=0.5681  val_acc=0.8016  val_F1=0.8082  28.9s
+[oasis_ghmoe_conv_s0] ep 34/40  loss=0.5754  val_acc=0.7924  val_F1=0.7958  29.0s
+[oasis_ghmoe_conv_s0] ep 35/40  loss=0.5574  val_acc=0.7914  val_F1=0.8011  32.6s
+[oasis_ghmoe_conv_s0] ep 36/40  loss=0.5531  val_acc=0.7852  val_F1=0.7936  31.6s
+[oasis_ghmoe_conv_s0] ep 37/40  loss=0.5462  val_acc=0.7883  val_F1=0.7981  29.4s
+[oasis_ghmoe_conv_s0] ep 38/40  loss=0.5564  val_acc=0.7914  val_F1=0.7991  29.1s
+[oasis_ghmoe_conv_s0] ep 39/40  loss=0.5391  val_acc=0.7883  val_F1=0.7964  29.1s
+[oasis_ghmoe_conv_s0] ep 40/40  loss=0.5352  val_acc=0.7945  val_F1=0.8031  29.3s
+[oasis_ghmoe_conv_s0] early stop at ep 40 (best ep 32, val F1 0.8336)
+[oasis_ghmoe_conv_s0] TEST acc=0.7893 F1=0.8124 AUC=0.9439 | subject acc=0.7865 F1=0.8136 | 3-class F1=0.7797
+[oasis_ghmoe_conv_s0] done

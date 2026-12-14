@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[t88m_age60/simplecnn_f0] recipe=scratch {'lr_head': 0.0005, 'lr_bb': 0.0005, 'wd': 0.05, 'max_epochs': 40, 'patience': 8, 'warmup': 2} slices train/val/test=3618/648/1080 subjects={'train': {'CDR0': 66, 'CDR0.5': 48, 'CDR1+': 20}, 'val': {'CDR0': 12, 'CDR0.5': 8, 'CDR1+': 4}, 'test': {'CDR0': 20, 'CDR0.5': 14, 'CDR1+': 6}}
+[t88m_age60/simplecnn_f0] ep 01/40 loss=1.0811 val_acc=0.5694 val_F1=0.4169 15.3s
+[t88m_age60/simplecnn_f0] ep 02/40 loss=1.0257 val_acc=0.5417 val_F1=0.4553 15.0s
+[t88m_age60/simplecnn_f0] ep 03/40 loss=1.0107 val_acc=0.1667 val_F1=0.0952 15.1s
+[t88m_age60/simplecnn_f0] ep 04/40 loss=0.9992 val_acc=0.1867 val_F1=0.1361 15.0s
+[t88m_age60/simplecnn_f0] ep 05/40 loss=0.9772 val_acc=0.5123 val_F1=0.3591 15.1s
+[t88m_age60/simplecnn_f0] ep 06/40 loss=0.9510 val_acc=0.3549 val_F1=0.3145 15.0s
+[t88m_age60/simplecnn_f0] ep 07/40 loss=0.9412 val_acc=0.6096 val_F1=0.4674 15.0s
+[t88m_age60/simplecnn_f0] ep 08/40 loss=0.9308 val_acc=0.3997 val_F1=0.2912 14.9s
+[t88m_age60/simplecnn_f0] ep 09/40 loss=0.9119 val_acc=0.3395 val_F1=0.2829 15.0s
+[t88m_age60/simplecnn_f0] ep 10/40 loss=0.9023 val_acc=0.5355 val_F1=0.3870 15.1s
+[t88m_age60/simplecnn_f0] ep 11/40 loss=0.8911 val_acc=0.5185 val_F1=0.3772 15.0s
+[t88m_age60/simplecnn_f0] ep 12/40 loss=0.8721 val_acc=0.1898 val_F1=0.1396 15.2s
+[t88m_age60/simplecnn_f0] ep 13/40 loss=0.8700 val_acc=0.4460 val_F1=0.4272 15.0s
+[t88m_age60/simplecnn_f0] ep 14/40 loss=0.8506 val_acc=0.3488 val_F1=0.2962 15.2s
+[t88m_age60/simplecnn_f0] ep 15/40 loss=0.8398 val_acc=0.4907 val_F1=0.3898 15.1s
+[t88m_age60/simplecnn_f0] early stop at ep 15 (best ep 7, val F1 0.4674)
+[t88m_age60/simplecnn_f0] TEST acc=0.4380 F1=0.3744 AUC=0.5936 | subject bal.acc=0.3889 F1=0.3960
+[t88m_age60/simplecnn_f0] done

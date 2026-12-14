@@ -1,0 +1,21 @@
+$PY -u src/train_ra1.py --split full --arch hybrid
+$PY -u src/train_ra1.py --split full --arch resnet
+$PY -u src/train_ra1.py --split full --arch swin_dense
+$PY -u src/train_ra1.py --split full --arch vit
+$PY -u src/train_ra1.py --split full --arch swin
+$PY -u src/train_ra1.py --split full --arch maxvit
+$PY -u src/train_ra1.py --split full --arch efficientnet
+$PY -u src/train_ra1.py --split full --arch densenet
+$PY -u src/train_ra1.py --split full --arch simplecnn
+$PY -u src/train_ra1.py --split full --arch ghmoe_conv
+$PY -u src/train_ra1.py --split full --arch hybrid --seed_rep 1
+$PY -u src/train_ra1.py --split full --arch resnet --seed_rep 1
+$PY -u src/train_ra1.py --split full --arch swin_dense --seed_rep 1
+$PY -u src/train_ra1.py --split full --arch hybrid --seed_rep 2
+$PY -u src/train_ra1.py --split full --arch resnet --seed_rep 2
+$PY -u src/train_ra1.py --split full --arch swin_dense --seed_rep 2
+$PY -u src/train_ra1.py --split full --mil --arch resnet
+$PY -u src/train_ra1.py --split full --mil --arch hybrid
+$PY -u src/train_ra1.py --split full --head ordinal --arch resnet
+$PY -u src/train_ra1.py --split full --head ordinal --arch hybrid
+$PY -u src/train_ra1.py --split full --head ordinal --arch swin_dense
